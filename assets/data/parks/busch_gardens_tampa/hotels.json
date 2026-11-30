@@ -1,0 +1,137 @@
+[
+  {
+    "id": "hotel_hampton_inn_suites_tampa_busch_gardens_area",
+    "name": "Hampton Inn & Suites Tampa Busch Gardens Area",
+    "description": "Hampton Inn & Suites Tampa Busch Gardens Area is a Busch Gardens partner hotel on East Busch Boulevard, just across from the park. It has an outdoor pool, free parking and a free on-the-go breakfast. Rates shown are rough estimates and change a lot by date.",
+    "image": "assets/images/busch_gardens_tampa/hotel_hampton_inn_suites_tampa_busch_gardens_area.png",
+    "lat": 28.0316,
+    "lng": -82.4195,
+    "rating": 4.1,
+    "topPick": true,
+    "website": "https://www.hilton.com/en/hotels/tpanbhx-hampton-suites-tampa-busch-gardens-area/",
+    "rooms": [
+      {
+        "key": "standard_room",
+        "name": "Standard Room",
+        "description": "Room with a microwave and mini-fridge.",
+        "pricePerNight": 139,
+        "breakfastIncluded": true
+      },
+      {
+        "key": "suite",
+        "name": "Suite",
+        "description": "Suite with more space for families.",
+        "pricePerNight": 165,
+        "breakfastIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "hotel_holiday_inn_express_tampa_usf_busch_gardens",
+    "name": "Holiday Inn Express & Suites Tampa USF / Busch Gardens",
+    "description": "Holiday Inn Express & Suites Tampa USF / Busch Gardens is a partner hotel on East Busch Boulevard with an outdoor heated pool, a fitness center, free breakfast and a free shuttle to the parks. Rates shown are rough estimates.",
+    "image": "assets/images/busch_gardens_tampa/hotel_holiday_inn_express_tampa_usf_busch_gardens.png",
+    "lat": 28.031,
+    "lng": -82.4283,
+    "rating": 3.9,
+    "topPick": false,
+    "website": "https://buschgardens.com/tampa/vacation-packages/hotel-partners",
+    "rooms": [
+      {
+        "key": "standard_room",
+        "name": "Standard Room",
+        "description": "Room with free breakfast.",
+        "pricePerNight": 110,
+        "breakfastIncluded": true
+      },
+      {
+        "key": "family_suite",
+        "name": "Family Suite",
+        "description": "Suite with extra sleeping space.",
+        "pricePerNight": 150,
+        "breakfastIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "hotel_hyatt_place_tampa_busch_gardens",
+    "name": "Hyatt Place Tampa / Busch Gardens",
+    "description": "Hyatt Place Tampa / Busch Gardens is a modern hotel about 1.7 km north of the park, with an outdoor pool, a fitness center and free Wi-Fi. A free breakfast buffet is offered. Rates shown are rough estimates.",
+    "image": "assets/images/busch_gardens_tampa/hotel_hyatt_place_tampa_busch_gardens.png",
+    "lat": 28.0526,
+    "lng": -82.4263,
+    "rating": 4,
+    "topPick": false,
+    "website": "https://www.hyatt.com/hyatt-place/en-US/tpazb-hyatt-place-tampa-busch-gardens",
+    "rooms": [
+      {
+        "key": "king_room",
+        "name": "King Room",
+        "description": "Modern room with a mini-fridge.",
+        "pricePerNight": 120,
+        "breakfastIncluded": true
+      },
+      {
+        "key": "family_room",
+        "name": "Family Room",
+        "description": "Room for families, with extra beds.",
+        "pricePerNight": 145,
+        "breakfastIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "hotel_la_quinta_tampa_usf",
+    "name": "La Quinta Inn & Suites by Wyndham Tampa USF",
+    "description": "La Quinta Inn & Suites by Wyndham Tampa USF is a budget-friendly hotel across from the University of South Florida, a short drive north of Busch Gardens. It has a pool, free breakfast, free parking and free Wi-Fi. Rates shown are rough estimates.",
+    "image": "assets/images/busch_gardens_tampa/hotel_la_quinta_tampa_usf.png",
+    "lat": 28.0548,
+    "lng": -82.423,
+    "rating": 4.1,
+    "topPick": false,
+    "website": "https://www.wyndhamhotels.com/laquinta/tampa-florida/la-quinta-usf-near-busch-gardens/overview",
+    "rooms": [
+      {
+        "key": "standard_room",
+        "name": "Standard Room",
+        "description": "Room with free breakfast.",
+        "pricePerNight": 100,
+        "breakfastIncluded": true
+      },
+      {
+        "key": "suite",
+        "name": "Suite",
+        "description": "Suite with more space.",
+        "pricePerNight": 130,
+        "breakfastIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "hotel_oasis_bay_suites",
+    "name": "Oasis Bay Suites",
+    "description": "Oasis Bay Suites is a partner hotel with spacious suites about 1 km from the park, renovated in 2024. It has an outdoor pool and a free breakfast buffet. Rates shown are rough estimates.",
+    "image": "assets/images/busch_gardens_tampa/hotel_oasis_bay_suites.png",
+    "lat": 28.0443,
+    "lng": -82.4255,
+    "rating": 4.2,
+    "topPick": false,
+    "website": "https://buschgardens.com/tampa/vacation-packages/hotel-partners",
+    "rooms": [
+      {
+        "key": "king_suite",
+        "name": "King Suite",
+        "description": "Spacious suite with a king bed.",
+        "pricePerNight": 125,
+        "breakfastIncluded": true
+      },
+      {
+        "key": "family_suite",
+        "name": "Family Suite",
+        "description": "Suite with a sofa bed for families.",
+        "pricePerNight": 150,
+        "breakfastIncluded": true
+      }
+    ]
+  }
+]

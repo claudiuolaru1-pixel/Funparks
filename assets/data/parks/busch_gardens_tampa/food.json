@@ -1,0 +1,114 @@
+[
+  {
+    "id": "food_dragon_fire_grill_pub",
+    "name": "Dragon Fire Grill & Pub",
+    "description": "An indoor food hall in Pantopia with Asian wok dishes, burgers, nachos, pasta and pizza, plus a pub with craft beer and cocktails for guests aged 21 and over. It takes part in the All-Day Dining Deal. Prices here are estimates.",
+    "topPick": true,
+    "type": "Restaurant",
+    "image": "assets/images/busch_gardens_tampa/food_dragon_fire_grill_pub.png",
+    "lat": 28.0381,
+    "lng": -82.4226,
+    "rating": 4.2,
+    "items": [
+      {
+        "name": "Double Cheeseburger",
+        "description": "Burger from the grill",
+        "price": 20.99
+      },
+      {
+        "name": "Beef & Broccoli",
+        "description": "Asian wok dish",
+        "price": 17
+      },
+      {
+        "name": "Grilled Chicken Caesar Wrap",
+        "description": "Chicken Caesar wrap",
+        "price": 15
+      }
+    ]
+  },
+  {
+    "id": "food_zagora_cafe",
+    "name": "Zagora Café",
+    "description": "A quick-service café in the Morocco area serving burgers, chicken tenders, salads and desserts. It takes part in the All-Day Dining Deal. Prices here are estimates.",
+    "topPick": false,
+    "type": "Burgers",
+    "image": "assets/images/busch_gardens_tampa/food_zagora_cafe.png",
+    "lat": 28.0343,
+    "lng": -82.4215,
+    "rating": 4,
+    "items": [
+      {
+        "name": "Cheeseburger",
+        "description": "Grilled cheeseburger",
+        "price": 16
+      },
+      {
+        "name": "Chicken Tenders",
+        "description": "Crispy chicken tenders",
+        "price": 15
+      },
+      {
+        "name": "Chicken Sandwich",
+        "description": "Chicken sandwich",
+        "price": 15
+      }
+    ]
+  },
+  {
+    "id": "food_zambia_smokehouse",
+    "name": "Zambia Smokehouse",
+    "description": "A barbecue spot in Stanleyville with smoked meats. Favourites include the Zambia Sampler with ribs, brisket and BBQ chicken, a pulled pork sandwich with mac and cheese, and S'mores cheesecake. It takes part in the All-Day Dining Deal. Prices here are estimates.",
+    "topPick": true,
+    "type": "BBQ",
+    "image": "assets/images/busch_gardens_tampa/food_zambia_smokehouse.png",
+    "lat": 28.037,
+    "lng": -82.424,
+    "rating": 4.3,
+    "items": [
+      {
+        "name": "Zambia Sampler",
+        "description": "Ribs, brisket and BBQ chicken with fries",
+        "price": 25
+      },
+      {
+        "name": "Pulled Pork Sandwich",
+        "description": "Smoked pulled pork with mac and cheese",
+        "price": 17
+      },
+      {
+        "name": "S'mores Cheesecake",
+        "description": "Cheesecake dessert",
+        "price": 8
+      }
+    ]
+  },
+  {
+    "id": "food_serengeti_overlook",
+    "name": "Serengeti Overlook",
+    "description": "A sit-down spot in the Edge of Africa area with views of the Serengeti Plain. Oasis Pizza serves pizza and fresh salads, and the Giraffe Bar next door has handcrafted cocktails and craft beer. Oasis Pizza takes part in the All-Day Dining Deal. Prices here are estimates.",
+    "topPick": false,
+    "type": "Pizza",
+    "image": "assets/images/busch_gardens_tampa/food_serengeti_overlook.png",
+    "lat": 28.036,
+    "lng": -82.421,
+    "rating": 4.2,
+    "items": [
+      {
+        "name": "Cheese Pizza",
+        "description": "Freshly baked pizza",
+        "price": 16
+      },
+      {
+        "name": "Garden Salad",
+        "description": "Fresh salad",
+        "price": 12
+      },
+      {
+        "name": "Craft Beer",
+        "description": "Draft beer at the Giraffe Bar",
+        "price": 9
+      }
+    ]
+  }
+]

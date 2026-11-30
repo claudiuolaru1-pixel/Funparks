@@ -1,0 +1,114 @@
+[
+  {
+    "id": "food_harmony_hall_marketplace",
+    "name": "Harmony Hall Marketplace",
+    "description": "Carowinds' flagship dining hall, a 26,500 sq ft air-conditioned marketplace with several food stations, Carolina signature dishes and live shows, plus a full-service bar. It accepts the Dining Pass. Prices here are estimates.",
+    "topPick": true,
+    "type": "Marketplace",
+    "image": "assets/images/carowinds/food_harmony_hall_marketplace.png",
+    "lat": 35.1015,
+    "lng": -80.9412,
+    "rating": 4.1,
+    "items": [
+      {
+        "name": "Burger",
+        "description": "Grilled hamburger from the grill station",
+        "price": 13
+      },
+      {
+        "name": "Pizza",
+        "description": "Personal pizza",
+        "price": 12
+      },
+      {
+        "name": "BBQ Sandwich",
+        "description": "Barbecue sandwich with a side",
+        "price": 14
+      }
+    ]
+  },
+  {
+    "id": "food_juke_box_diner",
+    "name": "Juke Box Diner",
+    "description": "A 1950s-style diner in Thrill Zone, in front of Hurler, with patio seating and a few vintage cars. The menu has burgers, hand-breaded chicken tenders, roast beef sandwiches, onion rings and fresh-cut fries. It accepts the Dining Pass. Prices here are estimates.",
+    "topPick": true,
+    "type": "Diner",
+    "image": "assets/images/carowinds/food_juke_box_diner.png",
+    "lat": 35.1032,
+    "lng": -80.944,
+    "rating": 4,
+    "items": [
+      {
+        "name": "Cheeseburger",
+        "description": "Burger with fresh-cut fries",
+        "price": 14
+      },
+      {
+        "name": "Chicken Tenders",
+        "description": "Hand-breaded chicken tenders",
+        "price": 13
+      },
+      {
+        "name": "Roast Beef Sandwich",
+        "description": "Roast beef sandwich",
+        "price": 13
+      }
+    ]
+  },
+  {
+    "id": "food_papa_luigis",
+    "name": "Papa Luigi's",
+    "description": "An Italian-inspired spot across from The Grand Carousel, beside the Carowinds Theater. It serves cheese, pepperoni and gluten-free pizza, breadsticks, salads and meatball subs. It accepts the Dining Pass. Prices here are estimates.",
+    "topPick": false,
+    "type": "Pizza",
+    "image": "assets/images/carowinds/food_papa_luigis.png",
+    "lat": 35.1018,
+    "lng": -80.941,
+    "rating": 3.9,
+    "items": [
+      {
+        "name": "Pepperoni Pizza",
+        "description": "Classic pepperoni pizza",
+        "price": 13
+      },
+      {
+        "name": "Meatball Sub",
+        "description": "Meatball sandwich",
+        "price": 12
+      },
+      {
+        "name": "Breadsticks",
+        "description": "Breadsticks with sauce",
+        "price": 7
+      }
+    ]
+  },
+  {
+    "id": "food_burrito_cafe",
+    "name": "Burrito Café",
+    "description": "A quick-service spot with burritos and Mexican-style dishes. At WinterFest it adds seasonal items such as chicken tamales and holiday pastelitos. It accepts the Dining Pass. Prices here are estimates.",
+    "topPick": false,
+    "type": "Mexican",
+    "image": "assets/images/carowinds/food_burrito_cafe.png",
+    "lat": 35.1008,
+    "lng": -80.9427,
+    "rating": 3.9,
+    "items": [
+      {
+        "name": "Burrito",
+        "description": "Burrito with rice and beans",
+        "price": 12
+      },
+      {
+        "name": "Chicken Tamales",
+        "description": "Two chicken tamales with Spanish rice (WinterFest)",
+        "price": 10
+      },
+      {
+        "name": "Holiday Pastelito",
+        "description": "Guava and cheese pastry (WinterFest)",
+        "price": 5
+      }
+    ]
+  }
+]

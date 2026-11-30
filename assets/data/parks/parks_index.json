@@ -2349,5 +2349,115 @@
         "statusConfidence": "Low",
         "seasonNote": "Open daily 10:00 to 18:00 until 30 Nov 2026. Hours from December are not confirmed. Some rides can be suspended on a given day, such as the Giant Pendulum on 24 Nov, so check the live status.",
         "closures": []
+    },
+    {
+        "id": "busch_gardens_tampa",
+        "name": "Busch Gardens Tampa Bay",
+        "city": "Tampa, Florida",
+        "country": "USA",
+        "type": "Theme Park",
+        "lat": 28.0379,
+        "lng": -82.4216,
+        "thumbnail": "assets/images/busch_gardens_tampa/park_thumbnail.png",
+        "website": "https://buschgardens.com/tampa",
+        "ticketsUrl": "https://buschgardens.com/tampa/tickets",
+        "detailAsset": "",
+        "openingHours": "10:00 - 18:00",
+        "entryPrices": {
+            "adult": 90,
+            "child": 90
+        },
+        "currency": "USD",
+        "queueTimesId": 24,
+        "status": "open",
+        "statusAsOf": "2026-11-26",
+        "statusSource": "Park website, event pages and enthusiast reports",
+        "statusConfidence": "Low",
+        "seasonNote": "Open year-round, usually from 10:00, with closing times that change by date. Christmas Town runs on select dates from 13 Nov 2026 to 4 Jan 2027. Falcon's Fury, Congo River Rapids and Cheetah Hunt were reported closed on and off in 2026 with no confirmed reopening date. Kumba closed for good on 2 Aug 2026.",
+        "closures": []
+    },
+    {
+        "id": "carowinds",
+        "name": "Carowinds",
+        "city": "Charlotte, North Carolina",
+        "country": "USA",
+        "type": "Theme Park",
+        "lat": 35.1028,
+        "lng": -80.9417,
+        "thumbnail": "assets/images/carowinds/park_thumbnail.png",
+        "website": "https://www.sixflags.com/carowinds",
+        "ticketsUrl": "https://www.sixflags.com/carowinds/daily-tickets",
+        "detailAsset": "",
+        "openingHours": "12:00 - 20:00",
+        "entryPrices": {
+            "adult": 45,
+            "child": 45
+        },
+        "currency": "USD",
+        "queueTimesId": 59,
+        "status": "limited_days",
+        "statusAsOf": "2026-11-30",
+        "statusSource": "Park event pages and press reports",
+        "statusConfidence": "Low",
+        "seasonNote": "Seasonal park. WinterFest runs on select dates from 27 Nov 2026 to 3 Jan 2027 (New Year's Eve party on 31 Dec), then the park closes until spring 2027 (opening date not announced; 2026 opened 14 March). Fury 325 and Thunder Striker have been closed since 13 Oct 2026 with no reopening date. Rip Roarin' Falls opens in 2027 (date not announced).",
+        "closures": [
+            {
+                "from": "2027-01-04",
+                "until": "2027-03-12",
+                "note": "Closed for the winter. The 2027 opening date has not been announced yet (the 2026 season opened on 14 March)."
+            }
+        ]
+    },
+    {
+        "id": "silver_dollar_city",
+        "name": "Silver Dollar City",
+        "city": "Branson, Missouri",
+        "country": "USA",
+        "type": "Theme Park",
+        "lat": 36.6681,
+        "lng": -93.337,
+        "thumbnail": "assets/images/silver_dollar_city/park_thumbnail.png",
+        "website": "https://www.silverdollarcity.com",
+        "ticketsUrl": "https://www.silverdollarcity.com/tickets",
+        "detailAsset": "",
+        "openingHours": "10:00 - 20:00",
+        "entryPrices": {
+            "adult": 95,
+            "child": 85
+        },
+        "currency": "USD",
+        "queueTimesId": 10,
+        "status": "limited_days",
+        "statusAsOf": "2026-11-30",
+        "statusSource": "Park website, press releases and event pages",
+        "statusConfidence": "Low",
+        "seasonNote": "Seasonal park. An Old Time Christmas runs 7 Nov 2026 to 2 Jan 2027, with most Tuesdays and Wednesdays closed until 16 Dec and closed on 24 and 25 Dec. The park then closes for winter until about mid-March 2027 (2027 passports start 12 March; opening date not confirmed). Thunderation retires after 2 Jan 2027. Miner's Mountain Express opens in spring 2027 and Silver Dollar City Resort on 9 Apr 2027. Water rides run March to October.",
+        "closures": [
+            {
+                "from": "2026-12-01",
+                "until": "2026-12-02",
+                "note": "Usually closed on Tuesdays and Wednesdays until 16 December during An Old Time Christmas. Check the official calendar."
+            },
+            {
+                "from": "2026-12-08",
+                "until": "2026-12-09",
+                "note": "Usually closed on Tuesdays and Wednesdays until 16 December during An Old Time Christmas. Check the official calendar."
+            },
+            {
+                "from": "2026-12-15",
+                "until": "2026-12-16",
+                "note": "Usually closed on Tuesdays and Wednesdays until 16 December during An Old Time Christmas. Check the official calendar."
+            },
+            {
+                "from": "2026-12-24",
+                "until": "2026-12-25",
+                "note": "Closed on 24 and 25 December."
+            },
+            {
+                "from": "2027-01-03",
+                "until": "2027-03-11",
+                "note": "Closed for the winter. 2027 Season Passports start on 12 March 2027; the opening date has not been announced yet."
+            }
+        ]
     }
 ]

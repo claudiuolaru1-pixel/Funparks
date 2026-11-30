@@ -1,0 +1,164 @@
+[
+  {
+    "id": "hotel_silver_dollar_city_resort",
+    "name": "Silver Dollar City Resort",
+    "description": "Silver Dollar City Resort is the park's own 262-room hotel, opening on 9 April 2027 (the date listed by the resort; it is not open yet). It has a two-story lobby overlooking Table Rock Lake, indoor and outdoor pools, a full-service restaurant, family suites with bunk beds and door-to-door transport to the park. Final rates are not confirmed; the rates shown are rough estimates.",
+    "image": "assets/images/silver_dollar_city/park_thumbnail.png",
+    "lat": 36.6652,
+    "lng": -93.344,
+    "rating": 4.5,
+    "topPick": true,
+    "website": "https://www.silverdollarcity.com/resort",
+    "rooms": [
+      {
+        "key": "king_room",
+        "name": "King Room",
+        "description": "Room with a king bed and views of the Ozarks.",
+        "pricePerNight": 249,
+        "breakfastIncluded": false
+      },
+      {
+        "key": "family_suite",
+        "name": "Family Suite",
+        "description": "Suite with bunk beds for kids.",
+        "pricePerNight": 329,
+        "breakfastIncluded": false
+      }
+    ]
+  },
+  {
+    "id": "hotel_the_lodges_at_table_rock",
+    "name": "The Lodges at Table Rock Lake",
+    "description": "The Lodges at Table Rock Lake is a small lodge-style property on Indian Point Road, about 1.6 km from the park, with free parking. Rates shown are rough estimates.",
+    "image": "assets/images/silver_dollar_city/hotel_the_lodges_at_table_rock.png",
+    "lat": 36.653,
+    "lng": -93.356,
+    "rating": 3.6,
+    "topPick": false,
+    "website": "https://www.silverdollarcity.com",
+    "rooms": [
+      {
+        "key": "lodge_room",
+        "name": "Lodge Room",
+        "description": "Room in a lodge-style building.",
+        "pricePerNight": 95,
+        "breakfastIncluded": false
+      },
+      {
+        "key": "house",
+        "name": "House",
+        "description": "House for larger groups.",
+        "pricePerNight": 200,
+        "breakfastIncluded": false
+      }
+    ]
+  },
+  {
+    "id": "hotel_the_lofts_on_indian_point",
+    "name": "The Lofts on Indian Point",
+    "description": "The Lofts on Indian Point is a motel-style property about 1.6 km from the park, with free parking and free Wi-Fi. It is a short drive from Table Rock Lake. Rates shown are rough estimates.",
+    "image": "assets/images/silver_dollar_city/hotel_the_lofts_on_indian_point.png",
+    "lat": 36.654,
+    "lng": -93.357,
+    "rating": 4.2,
+    "topPick": false,
+    "website": "https://www.silverdollarcity.com",
+    "rooms": [
+      {
+        "key": "standard_room",
+        "name": "Standard Room",
+        "description": "Simple room with free Wi-Fi.",
+        "pricePerNight": 90,
+        "breakfastIncluded": false
+      },
+      {
+        "key": "loft_room",
+        "name": "Loft Room",
+        "description": "Room with a loft for extra sleeping space.",
+        "pricePerNight": 120,
+        "breakfastIncluded": false
+      }
+    ]
+  },
+  {
+    "id": "hotel_tribesman_resort_table_rock",
+    "name": "Tribesman Resort on Table Rock Lake",
+    "description": "Tribesman Resort is a lakeside resort about 5 km from the park, a few minutes' walk from Table Rock Lake. It has indoor and outdoor pools and a marina, and every room has a balcony or patio. Rates shown are rough estimates.",
+    "image": "assets/images/silver_dollar_city/hotel_tribesman_resort_table_rock.png",
+    "lat": 36.642,
+    "lng": -93.364,
+    "rating": 4.1,
+    "topPick": false,
+    "website": "https://www.silverdollarcity.com",
+    "rooms": [
+      {
+        "key": "standard_room",
+        "name": "Standard Room",
+        "description": "Room with a balcony or patio.",
+        "pricePerNight": 120,
+        "breakfastIncluded": false
+      },
+      {
+        "key": "lake_suite",
+        "name": "Lake Suite",
+        "description": "Larger room near the lake.",
+        "pricePerNight": 170,
+        "breakfastIncluded": false
+      }
+    ]
+  },
+  {
+    "id": "hotel_baymont_branson_on_the_strip",
+    "name": "Baymont by Wyndham Branson – On the Strip",
+    "description": "Baymont by Wyndham Branson – On the Strip is a budget hotel off Highway 65 with an indoor pool, and a microwave, fridge and coffee maker in every room. It is about a 20-minute drive from the park. Rates shown are rough estimates.",
+    "image": "assets/images/silver_dollar_city/hotel_baymont_branson_on_the_strip.png",
+    "lat": 36.629,
+    "lng": -93.275,
+    "rating": 3.8,
+    "topPick": false,
+    "website": "https://www.wyndhamhotels.com",
+    "rooms": [
+      {
+        "key": "standard_room",
+        "name": "Standard Room",
+        "description": "Room with a microwave and fridge.",
+        "pricePerNight": 85,
+        "breakfastIncluded": false
+      },
+      {
+        "key": "family_room",
+        "name": "Family Room",
+        "description": "Room with two beds.",
+        "pricePerNight": 105,
+        "breakfastIncluded": false
+      }
+    ]
+  },
+  {
+    "id": "hotel_best_western_plus_landing_view",
+    "name": "Best Western Plus Landing View Inn & Suites",
+    "description": "Best Western Plus Landing View Inn & Suites is in downtown Branson near Branson Landing, with a microwave and fridge in all rooms and a continental breakfast with waffles. It is about a 30-minute drive from the park. Rates shown are rough estimates.",
+    "image": "assets/images/silver_dollar_city/hotel_best_western_plus_landing_view.png",
+    "lat": 36.6437,
+    "lng": -93.2185,
+    "rating": 4.1,
+    "topPick": false,
+    "website": "https://www.bestwestern.com",
+    "rooms": [
+      {
+        "key": "standard_room",
+        "name": "Standard Room",
+        "description": "Room with a microwave and fridge.",
+        "pricePerNight": 90,
+        "breakfastIncluded": true
+      },
+      {
+        "key": "family_suite",
+        "name": "Family Suite",
+        "description": "Suite with extra space for families.",
+        "pricePerNight": 130,
+        "breakfastIncluded": true
+      }
+    ]
+  }
+]

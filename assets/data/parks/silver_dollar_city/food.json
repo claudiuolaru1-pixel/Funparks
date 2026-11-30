@@ -1,0 +1,114 @@
+[
+  {
+    "id": "food_mollys_mill_restaurant",
+    "name": "Molly's Mill Restaurant",
+    "description": "The park's first restaurant, one of the original buildings on Main Street, serving homestyle Ozarks meals for over 40 years. Expect fried chicken, catfish, meatloaf, mac and cheese, vegetables and dessert; at Christmas there is a holiday buffet with hickory-smoked prime rib. Prices here are estimates.",
+    "topPick": true,
+    "type": "Southern",
+    "image": "assets/images/silver_dollar_city/food_mollys_mill_restaurant.png",
+    "lat": 36.6683,
+    "lng": -93.3396,
+    "rating": 4.4,
+    "items": [
+      {
+        "name": "Fried Chicken",
+        "description": "Ozark-style fried chicken with sides",
+        "price": 22
+      },
+      {
+        "name": "Catfish",
+        "description": "Fried catfish with sides",
+        "price": 22
+      },
+      {
+        "name": "Holiday Buffet",
+        "description": "Prime rib and holiday favourites (Christmas season)",
+        "price": 30
+      }
+    ]
+  },
+  {
+    "id": "food_rivertown_smokehouse",
+    "name": "Rivertown Smokehouse",
+    "description": "A barbecue spot in Rivertown known for smoked chicken, beef and ribs. Sides include molasses baked beans and coleslaw, and the Hog Back Tater is a popular loaded potato. Prices here are estimates.",
+    "topPick": true,
+    "type": "BBQ",
+    "image": "assets/images/silver_dollar_city/food_rivertown_smokehouse.png",
+    "lat": 36.6686,
+    "lng": -93.3374,
+    "rating": 4.4,
+    "items": [
+      {
+        "name": "Smoked Ribs",
+        "description": "Smoked ribs with two sides",
+        "price": 21
+      },
+      {
+        "name": "Smoked Chicken Plate",
+        "description": "Smoked chicken with sides",
+        "price": 18
+      },
+      {
+        "name": "Hog Back Tater",
+        "description": "Loaded baked potato",
+        "price": 12
+      }
+    ]
+  },
+  {
+    "id": "food_fried_fancies",
+    "name": "Fried Fancies",
+    "description": "A quick-service spot on Hugo's Hill Street beside the waterfall, with a large covered deck. It serves hand-breaded chicken tenders with curly fries, hand-dipped corn dogs and funnel cakes, with seasonal specials. Prices here are estimates.",
+    "topPick": false,
+    "type": "Fast food",
+    "image": "assets/images/silver_dollar_city/food_fried_fancies.png",
+    "lat": 36.6677,
+    "lng": -93.3378,
+    "rating": 4.1,
+    "items": [
+      {
+        "name": "Chicken Tenders",
+        "description": "Hand-breaded tenders with curly fries",
+        "price": 14
+      },
+      {
+        "name": "Corn Dog",
+        "description": "Hand-dipped corn dog",
+        "price": 9
+      },
+      {
+        "name": "Funnel Cake",
+        "description": "Fresh funnel cake",
+        "price": 9
+      }
+    ]
+  },
+  {
+    "id": "food_eva_and_delilahs_bakery",
+    "name": "Eva & Delilah's Bakery",
+    "description": "A bakery near the entrance where you can watch the bakers prepare Danishes, breads and famous cinnamon rolls, with handcrafted drinks. Seasonal treats such as a gingerbread cinnamon roll appear at Christmas. Prices here are estimates.",
+    "topPick": false,
+    "type": "Bakery",
+    "image": "assets/images/silver_dollar_city/food_eva_and_delilahs_bakery.png",
+    "lat": 36.668,
+    "lng": -93.3401,
+    "rating": 4.5,
+    "items": [
+      {
+        "name": "Cinnamon Roll",
+        "description": "Large fresh cinnamon roll",
+        "price": 8
+      },
+      {
+        "name": "Danish",
+        "description": "Fresh-baked Danish",
+        "price": 5
+      },
+      {
+        "name": "Hot Chocolate",
+        "description": "Handcrafted hot chocolate",
+        "price": 5
+      }
+    ]
+  }
+]

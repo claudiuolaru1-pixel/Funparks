@@ -1,0 +1,137 @@
+[
+  {
+    "id": "hotel_springhill_suites_charlotte_carowinds",
+    "name": "SpringHill Suites by Marriott Charlotte at Carowinds",
+    "description": "SpringHill Suites by Marriott Charlotte at Carowinds is the on-site hotel next to the park, with suite-style rooms and free breakfast. Booking runs through the Carowinds website. Rates shown are rough estimates.",
+    "image": "assets/images/carowinds/hotel_springhill_suites_charlotte_carowinds.png",
+    "lat": 35.1007,
+    "lng": -80.938,
+    "rating": 4.1,
+    "topPick": true,
+    "website": "https://www.sixflags.com/carowinds",
+    "rooms": [
+      {
+        "key": "studio_suite",
+        "name": "Studio Suite",
+        "description": "Suite with a sofa bed and a mini-fridge.",
+        "pricePerNight": 189,
+        "breakfastIncluded": true
+      },
+      {
+        "key": "two_room_suite",
+        "name": "Two-Room Suite",
+        "description": "Suite with a separate bedroom for families.",
+        "pricePerNight": 229,
+        "breakfastIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "hotel_carowinds_camp_wilderness",
+    "name": "Carowinds Camp Wilderness",
+    "description": "Carowinds Camp Wilderness is the park's campground resort, with cabins and RV sites close to the park. It often runs offers such as a free third night on select stays. Rates shown are rough estimates.",
+    "image": "assets/images/carowinds/hotel_carowinds_camp_wilderness.png",
+    "lat": 35.0987,
+    "lng": -80.9455,
+    "rating": 4,
+    "topPick": false,
+    "website": "https://www.sixflags.com/carowinds",
+    "rooms": [
+      {
+        "key": "cabin",
+        "name": "Cabin",
+        "description": "Cabin for a family stay near the park.",
+        "pricePerNight": 159,
+        "breakfastIncluded": false
+      },
+      {
+        "key": "rv_site",
+        "name": "RV Site",
+        "description": "Site for your own RV.",
+        "pricePerNight": 69,
+        "breakfastIncluded": false
+      }
+    ]
+  },
+  {
+    "id": "hotel_holiday_inn_express_charlotte_southwest",
+    "name": "Holiday Inn Express & Suites Charlotte Southwest",
+    "description": "Holiday Inn Express & Suites Charlotte Southwest is a hotel a short drive from the park, with free breakfast. Rates shown are rough estimates.",
+    "image": "assets/images/carowinds/hotel_holiday_inn_express_charlotte_southwest.png",
+    "lat": 35.0963,
+    "lng": -80.9392,
+    "rating": 3.9,
+    "topPick": false,
+    "website": "https://www.ihg.com",
+    "rooms": [
+      {
+        "key": "standard_room",
+        "name": "Standard Room",
+        "description": "Room with free breakfast.",
+        "pricePerNight": 119,
+        "breakfastIncluded": true
+      },
+      {
+        "key": "family_suite",
+        "name": "Family Suite",
+        "description": "Suite with extra sleeping space.",
+        "pricePerNight": 149,
+        "breakfastIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "hotel_towneplace_suites_fort_mill",
+    "name": "TownePlace Suites by Marriott Fort Mill at Carowinds Blvd",
+    "description": "TownePlace Suites by Marriott Fort Mill at Carowinds Blvd is an extended-stay style hotel near the park, with suites that include a kitchen. Rates shown are rough estimates.",
+    "image": "assets/images/carowinds/hotel_towneplace_suites_fort_mill.png",
+    "lat": 35.0925,
+    "lng": -80.9391,
+    "rating": 4,
+    "topPick": false,
+    "website": "https://www.marriott.com",
+    "rooms": [
+      {
+        "key": "studio_suite",
+        "name": "Studio Suite",
+        "description": "Studio with a kitchen.",
+        "pricePerNight": 139,
+        "breakfastIncluded": true
+      },
+      {
+        "key": "two_bedroom_suite",
+        "name": "Two-Bedroom Suite",
+        "description": "Suite with two bedrooms and a kitchen.",
+        "pricePerNight": 189,
+        "breakfastIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "hotel_comfort_inn_fort_mill_carowinds",
+    "name": "Comfort Inn Fort Mill Amusement Park at Carowinds Blvd",
+    "description": "Comfort Inn Fort Mill Amusement Park at Carowinds Blvd is a budget-friendly hotel near the park, with free breakfast. Rates shown are rough estimates.",
+    "image": "assets/images/carowinds/hotel_comfort_inn_fort_mill_carowinds.png",
+    "lat": 35.0942,
+    "lng": -80.9385,
+    "rating": 3.8,
+    "topPick": false,
+    "website": "https://www.choicehotels.com",
+    "rooms": [
+      {
+        "key": "standard_room",
+        "name": "Standard Room",
+        "description": "Room with free breakfast.",
+        "pricePerNight": 99,
+        "breakfastIncluded": true
+      },
+      {
+        "key": "family_room",
+        "name": "Family Room",
+        "description": "Room with two beds.",
+        "pricePerNight": 119,
+        "breakfastIncluded": true
+      }
+    ]
+  }
+]
