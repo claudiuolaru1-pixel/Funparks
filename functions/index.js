@@ -73,6 +73,7 @@ const FUNPARKS_PARKS = [
   { id: "six_flags_over_texas", name: "Six Flags Over Texas", country: "USA" },
   { id: "liseberg", name: "Liseberg", country: "Sweden" },
   { id: "ocean_park_hk", name: "Ocean Park Hong Kong", country: "Hong Kong" },
+  { id: "djurs_sommerland", name: "Djurs Sommerland", country: "Denmark" },
   { id: "silver_dollar_city", name: "Silver Dollar City", country: "USA" },
   { id: "carowinds", name: "Carowinds", country: "USA" },
   { id: "busch_gardens_tampa", name: "Busch Gardens Tampa Bay", country: "USA" },

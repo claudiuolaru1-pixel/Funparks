@@ -1,0 +1,137 @@
+[
+  {
+    "id": "hotel_lubker_golf_spa_resort",
+    "name": "Lübker Golf & Spa Resort",
+    "description": "Lübker Golf & Spa Resort in Nimtofte is the closest hotel resort to the park, about 2 km away, with a 36-hole golf course, a spa with a subtropical bath, a pool, a brasserie and apartments. Rates shown are rough estimates.",
+    "image": "assets/images/djurs_sommerland/hotel_lubker_golf_spa_resort.png",
+    "lat": 56.4125,
+    "lng": 10.5335,
+    "rating": 4.3,
+    "topPick": true,
+    "website": "https://lubker.com/en/stay",
+    "rooms": [
+      {
+        "key": "lodge_apartment",
+        "name": "Lodge Apartment",
+        "description": "Apartment next to the golf course.",
+        "pricePerNight": 1200,
+        "breakfastIncluded": false
+      },
+      {
+        "key": "family_apartment",
+        "name": "Family Apartment",
+        "description": "Larger apartment for families.",
+        "pricePerNight": 1600,
+        "breakfastIncluded": false
+      }
+    ]
+  },
+  {
+    "id": "hotel_marina_grenaa",
+    "name": "Hotel Marina (Grenaa)",
+    "description": "Hotel Marina is in Grenaa next to the forest and a child-friendly beach, about 25 km from the park, with free parking and Wi-Fi and apartments available. Rates shown are rough estimates.",
+    "image": "assets/images/djurs_sommerland/hotel_marina_grenaa.png",
+    "lat": 56.4165,
+    "lng": 10.926,
+    "rating": 4,
+    "topPick": false,
+    "website": "https://visitdenmark.com/denmark/plan-your-trip/hotel-marina-gdk946146",
+    "rooms": [
+      {
+        "key": "standard_room",
+        "name": "Standard Room",
+        "description": "Simple room near the beach.",
+        "pricePerNight": 750,
+        "breakfastIncluded": false
+      },
+      {
+        "key": "apartment",
+        "name": "Apartment",
+        "description": "Apartment with a kitchen.",
+        "pricePerNight": 1000,
+        "breakfastIncluded": false
+      }
+    ]
+  },
+  {
+    "id": "hotel_kysthotellet_grenaa",
+    "name": "Kysthotellet (Grenaa)",
+    "description": "Kysthotellet in Grenaa is a 3-star hotel by the coast, next to a golf course and a short walk from Kattegatcentret, about 25 to 30 km from the park, with a free breakfast buffet. Rates shown are rough estimates.",
+    "image": "assets/images/djurs_sommerland/hotel_kysthotellet_grenaa.png",
+    "lat": 56.417,
+    "lng": 10.925,
+    "rating": 4,
+    "topPick": false,
+    "website": "https://www.firsthotels.com/hotels/denmark/grenaa/kysthotellet-first-partner-collection",
+    "rooms": [
+      {
+        "key": "standard_room",
+        "name": "Standard Room",
+        "description": "Room with free breakfast.",
+        "pricePerNight": 850,
+        "breakfastIncluded": true
+      },
+      {
+        "key": "family_room",
+        "name": "Family Room",
+        "description": "Room for families.",
+        "pricePerNight": 1100,
+        "breakfastIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "hotel_danland_norddjurs",
+    "name": "Danland Norddjurs",
+    "description": "Danland Norddjurs Feriecenter is a family holiday village at Bønnerup Strand near Glesborg, about 20 km from the park, with a pool, a sauna and holiday apartments, and a beach 200 m away. Rates shown are rough estimates.",
+    "image": "assets/images/djurs_sommerland/hotel_danland_norddjurs.png",
+    "lat": 56.533,
+    "lng": 10.899,
+    "rating": 4,
+    "topPick": false,
+    "website": "https://sembo.com/places/glesborg-denmark/hotels/DK-1068/danland-norddjurs-feriecenter",
+    "rooms": [
+      {
+        "key": "holiday_apartment",
+        "name": "Holiday Apartment",
+        "description": "Apartment with a kitchen for families.",
+        "pricePerNight": 1000,
+        "breakfastIncluded": false
+      },
+      {
+        "key": "large_apartment",
+        "name": "Large Apartment",
+        "description": "Apartment for larger groups.",
+        "pricePerNight": 1400,
+        "breakfastIncluded": false
+      }
+    ]
+  },
+  {
+    "id": "hotel_gjerrild_kro",
+    "name": "Hotel Gjerrild Kro",
+    "description": "Hotel Gjerrild Kro is a cosy, family-run Danish inn near the forest and a child-friendly beach, with a restaurant serving classic Danish food, about 20 km from the park. Rates shown are rough estimates.",
+    "image": "assets/images/djurs_sommerland/hotel_gjerrild_kro.png",
+    "lat": 56.5,
+    "lng": 10.813,
+    "rating": 4.2,
+    "topPick": false,
+    "website": "https://www.visitdenmark.com/denmark/plan-your-trip/hotel-gjerrild-kro-gdk1071186",
+    "rooms": [
+      {
+        "key": "standard_room",
+        "name": "Standard Room",
+        "description": "Room at the inn.",
+        "pricePerNight": 1000,
+        "breakfastIncluded": false
+      },
+      {
+        "key": "family_room",
+        "name": "Family Room",
+        "description": "Room for families.",
+        "pricePerNight": 1300,
+        "breakfastIncluded": false
+      }
+    ]
+  }
+]

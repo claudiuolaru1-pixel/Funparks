@@ -2459,5 +2459,37 @@
                 "note": "Closed for the winter. 2027 Season Passports start on 12 March 2027; the opening date has not been announced yet."
             }
         ]
+    },
+    {
+        "id": "djurs_sommerland",
+        "name": "Djurs Sommerland",
+        "city": "Nimtofte, Djursland",
+        "country": "Denmark",
+        "type": "Theme Park",
+        "lat": 56.4259,
+        "lng": 10.5506,
+        "thumbnail": "assets/images/djurs_sommerland/park_thumbnail.png",
+        "website": "https://djurssommerland.dk/en/",
+        "ticketsUrl": "https://djurssommerland.dk/en/tickets-and-prices/1-day-tickets/",
+        "detailAsset": "",
+        "openingHours": "10:00 - 18:00",
+        "entryPrices": {
+            "adult": 375,
+            "child": 375
+        },
+        "currency": "DKK",
+        "queueTimesId": 290,
+        "status": "seasonal_closed",
+        "statusAsOf": "2026-12-01",
+        "statusSource": "Park website and tourism pages",
+        "statusConfidence": "Low",
+        "seasonNote": "Seasonal park, closed for the winter. It reopens in April 2027 (opening date not announced; the 2026 season started on 30 March). Midgårdsormen, a new Intamin Hot Racer, opens in 2027 (date not announced). The Vandland water park is open in summer only.",
+        "closures": [
+            {
+                "from": "2026-10-19",
+                "until": "2027-03-31",
+                "note": "Closed for the winter. The park reopens in April 2027; the exact date has not been announced yet (the 2026 season started on 30 March)."
+            }
+        ]
     }
 ]

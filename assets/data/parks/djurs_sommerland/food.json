@@ -1,0 +1,104 @@
+[
+  {
+    "id": "food_western_saloon_pizzeria",
+    "name": "Western Saloon Pizzeria",
+    "description": "A pizza buffet with homemade pizzas baked in a stone oven, pasta dishes, antipasti, salads and freshly baked bread. Soft drinks are included, and gluten-free and vegetarian options are available. The adult buffet is about 219 DKK. Prices here are estimates.",
+    "topPick": false,
+    "type": "Pizza buffet",
+    "image": "assets/images/djurs_sommerland/food_western_saloon_pizzeria.png",
+    "lat": 56.4252,
+    "lng": 10.5528,
+    "rating": 4,
+    "items": [
+      {
+        "name": "Pizza buffet (adult)",
+        "description": "Stone-oven pizzas, pasta, antipasti and salads, soft drinks included",
+        "price": 219
+      },
+      {
+        "name": "Pizza buffet (child)",
+        "description": "Reduced price for children",
+        "price": 119
+      }
+    ]
+  },
+  {
+    "id": "food_joes_burger_spareribs",
+    "name": "Joe's Burger & Spareribs",
+    "description": "A buffet restaurant where you build your own burger and eat spareribs, with free soft-drink refills and organic juice included. Gluten-free, vegetarian and vegan alternatives are available. Prices here are estimates.",
+    "topPick": true,
+    "type": "Burgers & ribs",
+    "image": "assets/images/djurs_sommerland/food_joes_burger_spareribs.png",
+    "lat": 56.4258,
+    "lng": 10.5518,
+    "rating": 4.2,
+    "items": [
+      {
+        "name": "Burger & spareribs buffet",
+        "description": "Build-your-own burger and spareribs, drinks included",
+        "price": 229
+      },
+      {
+        "name": "Children's buffet",
+        "description": "Reduced price for children",
+        "price": 129
+      }
+    ]
+  },
+  {
+    "id": "food_laredo_buffet",
+    "name": "Laredo Buffet",
+    "description": "A family buffet in Westernland, open from 12:00, with oven-roasted chicken, Southern fried chicken, braised pork, baked vegetables, mac and cheese, potatoes and a salad buffet. Soft drinks are included. About 229 DKK for adults, 139 DKK for children up to 150 cm, 99 DKK up to 110 cm, and free up to 90 cm. Prices can change.",
+    "topPick": false,
+    "type": "Buffet",
+    "image": "assets/images/djurs_sommerland/food_laredo_buffet.png",
+    "lat": 56.4254,
+    "lng": 10.5535,
+    "rating": 4.1,
+    "items": [
+      {
+        "name": "Buffet (adult)",
+        "description": "Chicken, pork, mac and cheese, potatoes and salad buffet, soft drinks included",
+        "price": 229
+      },
+      {
+        "name": "Buffet (child up to 150 cm)",
+        "description": "Reduced child price",
+        "price": 139
+      },
+      {
+        "name": "Buffet (child up to 110 cm)",
+        "description": "Reduced child price",
+        "price": 99
+      }
+    ]
+  },
+  {
+    "id": "food_pirates_food_market",
+    "name": "Pirate's Food Market",
+    "description": "A pirate-themed food market in Piratland with burgers such as the Skipper and Sørøver burgers, a children's burger and refreshing sides and drinks. Prices here are estimates.",
+    "topPick": false,
+    "type": "Food market",
+    "image": "assets/images/djurs_sommerland/food_pirates_food_market.png",
+    "lat": 56.4266,
+    "lng": 10.5472,
+    "rating": 4,
+    "items": [
+      {
+        "name": "Skipper Burger",
+        "description": "Burger with chicken patty, salad and tomato",
+        "price": 89
+      },
+      {
+        "name": "Sørøver Burger",
+        "description": "Pirate burger with the works",
+        "price": 99
+      },
+      {
+        "name": "Children's Burger",
+        "description": "Small burger with ketchup",
+        "price": 69
+      }
+    ]
+  }
+]

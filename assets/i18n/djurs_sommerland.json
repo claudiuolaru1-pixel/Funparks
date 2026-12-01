@@ -1,0 +1,420 @@
+{
+  "overview": {
+    "ov_overview_body": {
+      "en": "Djurs Sommerland is a family theme park in Nimtofte on Djursland, Denmark, which opened in 1981 and is still run by the founding family. It covers about 33 hectares in nine themed areas, including Piratland, Wild Asia, Mexicoland and Dinosaurland, plus the Vandland water park, and has more than 60 rides, all included in admission. It is known for its nine coasters, among them Piraten, Juvelen and DrageKongen, and draws more than 800,000 visitors a year. The park is seasonal, from about April to October, with a Halloween event in the autumn holidays.",
+      "es": "Djurs Sommerland es un parque temático familiar en Nimtofte, en Djursland (Dinamarca), que abrió en 1981 y sigue en manos de la familia fundadora. Ocupa unas 33 hectáreas repartidas en nueve zonas temáticas, como Piratland, Wild Asia, Mexicoland y Dinosaurland, además del parque acuático Vandland, y tiene más de 60 atracciones, todas incluidas en la entrada. Es conocido por sus nueve montañas rusas, entre ellas Piraten, Juvelen y DrageKongen, y recibe más de 800.000 visitantes al año. El parque es de temporada, de abril a octubre aproximadamente, con un evento de Halloween en las vacaciones de otoño.",
+      "fr": "Djurs Sommerland est un parc d'attractions familial à Nimtofte, dans le Djursland (Danemark), ouvert en 1981 et toujours dirigé par la famille fondatrice. Il s'étend sur environ 33 hectares répartis en neuf univers thématiques, dont Piratland, Wild Asia, Mexicoland et Dinosaurland, ainsi que le parc aquatique Vandland, et compte plus de 60 attractions, toutes comprises dans l'entrée. Il est connu pour ses neuf coasters, dont Piraten, Juvelen et DrageKongen, et accueille plus de 800 000 visiteurs par an. Le parc est saisonnier, d'avril à octobre environ, avec un événement d'Halloween pendant les vacances d'automne.",
+      "de": "Djurs Sommerland ist ein Familienfreizeitpark in Nimtofte auf Djursland in Dänemark, der 1981 eröffnete und bis heute von der Gründerfamilie geführt wird. Er umfasst etwa 33 Hektar in neun Themenbereichen, darunter Piratland, Wild Asia, Mexicoland und Dinosaurland, dazu den Wasserpark Vandland, und bietet mehr als 60 Fahrgeschäfte, die alle im Eintritt enthalten sind. Bekannt ist er für seine neun Achterbahnen, darunter Piraten, Juvelen und DrageKongen, und lockt über 800.000 Besucher pro Jahr an. Der Park ist saisonal, etwa von April bis Oktober, mit einem Halloween-Event in den Herbstferien.",
+      "it": "Djurs Sommerland è un parco divertimenti per famiglie a Nimtofte, nello Djursland (Danimarca), aperto nel 1981 e ancora gestito dalla famiglia fondatrice. Si estende su circa 33 ettari in nove aree tematiche, tra cui Piratland, Wild Asia, Mexicoland e Dinosaurland, più il parco acquatico Vandland, e ha oltre 60 attrazioni, tutte incluse nell'ingresso. È noto per le sue nove montagne russe, tra cui Piraten, Juvelen e DrageKongen, e accoglie oltre 800.000 visitatori all'anno. Il parco è stagionale, da aprile a ottobre circa, con un evento di Halloween durante le vacanze autunnali.",
+      "nl": "Djurs Sommerland is een familiepretpark in Nimtofte op Djursland in Denemarken, dat in 1981 opende en nog steeds door de oprichtersfamilie wordt geleid. Het beslaat ongeveer 33 hectare in negen themagebieden, waaronder Piratland, Wild Asia, Mexicoland en Dinosaurland, plus het waterpark Vandland, en heeft meer dan 60 attracties die allemaal bij de toegang zijn inbegrepen. Het staat bekend om zijn negen achtbanen, waaronder Piraten, Juvelen en DrageKongen, en trekt meer dan 800.000 bezoekers per jaar. Het park is seizoensgebonden, ongeveer van april tot oktober, met een Halloween-evenement in de herfstvakantie.",
+      "pt": "O Djurs Sommerland é um parque temático familiar em Nimtofte, em Djursland (Dinamarca), que abriu em 1981 e continua gerido pela família fundadora. Ocupa cerca de 33 hectares em nove zonas temáticas, incluindo Piratland, Wild Asia, Mexicoland e Dinosaurland, além do parque aquático Vandland, e tem mais de 60 atrações, todas incluídas na entrada. É conhecido pelas suas nove montanhas-russas, entre elas Piraten, Juvelen e DrageKongen, e recebe mais de 800 000 visitantes por ano. O parque é sazonal, de abril a outubro aproximadamente, com um evento de Halloween nas férias de outono.",
+      "ru": "Djurs Sommerland — семейный парк развлечений в Нимтофте, на полуострове Дюрсланд в Дании, открытый в 1981 году и до сих пор управляемый семьёй основателей. Его площадь около 33 гектаров, парк разделён на девять тематических зон, среди которых Piratland, Wild Asia, Mexicoland и Dinosaurland, а также аквапарк Vandland; здесь более 60 аттракционов, и все они входят в стоимость билета. Парк известен девятью горками, включая Piraten, Juvelen и DrageKongen, и принимает более 800 000 гостей в год. Парк сезонный, примерно с апреля по октябрь, а на осенних каникулах проходит Хэллоуин.",
+      "zh": "Djurs Sommerland是位于丹麦日德兰半岛Djursland地区Nimtofte的家庭主题乐园，1981年开业，至今仍由创始家族经营。乐园占地约33公顷，分为九个主题区，包括Piratland、Wild Asia、Mexicoland和Dinosaurland，另有Vandland水上乐园，共有60多个游乐项目，全部包含在门票内。乐园以九条过山车闻名，包括Piraten、Juvelen和DrageKongen，每年接待超过80万名游客。乐园为季节性开放，大约从4月到10月，秋假期间举办万圣节活动。",
+      "ar": "Djurs Sommerland متنزه ترفيهي عائلي في نيمتوفتي بمنطقة دورسلاند في الدنمارك، افتُتح عام 1981 وما زالت تديره العائلة المؤسسة. تبلغ مساحته نحو 33 هكتاراً موزعة على تسع مناطق موضوعية منها Piratland وWild Asia وMexicoland وDinosaurland إضافة إلى المتنزه المائي Vandland، وفيه أكثر من 60 لعبة كلها مشمولة بالتذكرة. يشتهر بقطاراته التسعة ومنها Piraten وJuvelen وDrageKongen، ويستقبل أكثر من 800 ألف زائر سنوياً. المتنزه موسمي من أبريل إلى أكتوبر تقريباً مع فعالية هالوين في عطلة الخريف."
+    },
+    "ov_highlights_body": {
+      "en": "Piraten is a 32 m Intamin coaster reaching 90 km/h, Juvelen is Denmark's longest coaster at 1 km with a double launch, and DrageKongen is a family suspended coaster 30 m high. Tigeren is a 45 m Gyro Swing, El Grito is a 60 m drop tower, SpinOsaurus is a Disk'O Coaster, and Skatteøen is a water coaster with a 22 m drop. Dino Xpedition is a jeep safari through a dinosaur reserve, and Midgårdsormen, the first Hot Racer in Northern Europe, opens in 2027.",
+      "es": "Piraten es una montaña rusa de Intamin de 32 m que alcanza 90 km/h, Juvelen es la más larga de Dinamarca con 1 km y doble lanzamiento, y DrageKongen es una montaña rusa suspendida familiar de 30 m. Tigeren es un Gyro Swing de 45 m, El Grito es una torre de caída de 60 m, SpinOsaurus es una Disk'O Coaster y Skatteøen es una montaña rusa acuática con una caída de 22 m. Dino Xpedition es un safari en jeep por una reserva de dinosaurios, y Midgårdsormen, el primer Hot Racer del norte de Europa, abre en 2027.",
+      "fr": "Piraten est un coaster Intamin de 32 m atteignant 90 km/h, Juvelen est le plus long du Danemark avec 1 km et un double lancement, et DrageKongen est un coaster suspendu familial de 30 m. Tigeren est un Gyro Swing de 45 m, El Grito une tour de chute de 60 m, SpinOsaurus un Disk'O Coaster et Skatteøen un coaster aquatique avec une chute de 22 m. Dino Xpedition est un safari en jeep dans une réserve de dinosaures, et Midgårdsormen, premier Hot Racer d'Europe du Nord, ouvre en 2027.",
+      "de": "Piraten ist ein 32 m hoher Intamin-Coaster mit 90 km/h, Juvelen ist mit 1 km und zwei Katapultstarts Dänemarks längste Achterbahn, und DrageKongen ist ein familienfreundlicher Suspended Coaster mit 30 m Höhe. Tigeren ist eine 45 m hohe Gyro Swing, El Grito ein 60 m hoher Freifallturm, SpinOsaurus ein Disk'O Coaster und Skatteøen eine Wasserachterbahn mit 22 m Abfall. Dino Xpedition ist eine Jeep-Safari durch ein Dinosaurier-Reservat, und Midgårdsormen, der erste Hot Racer Nordeuropas, eröffnet 2027.",
+      "it": "Piraten è una montagna russa Intamin di 32 m che raggiunge 90 km/h, Juvelen è la più lunga della Danimarca con 1 km e doppio lancio, e DrageKongen è una montagna russa sospesa per famiglie alta 30 m. Tigeren è un Gyro Swing di 45 m, El Grito una torre di caduta di 60 m, SpinOsaurus una Disk'O Coaster e Skatteøen una montagna russa acquatica con una caduta di 22 m. Dino Xpedition è un safari in jeep in una riserva di dinosauri, e Midgårdsormen, il primo Hot Racer del Nord Europa, apre nel 2027.",
+      "nl": "Piraten is een 32 m hoge Intamin-achtbaan met 90 km/u, Juvelen is met 1 km en twee lanceringen de langste achtbaan van Denemarken en DrageKongen is een familie-suspended coaster van 30 m hoog. Tigeren is een Gyro Swing van 45 m, El Grito een valtoren van 60 m, SpinOsaurus een Disk'O Coaster en Skatteøen een waterachtbaan met een val van 22 m. Dino Xpedition is een jeepsafari door een dinosaurusreservaat en Midgårdsormen, de eerste Hot Racer van Noord-Europa, opent in 2027.",
+      "pt": "O Piraten é uma montanha-russa da Intamin de 32 m que atinge 90 km/h, o Juvelen é a mais longa da Dinamarca com 1 km e duplo lançamento, e o DrageKongen é uma montanha-russa suspensa familiar com 30 m de altura. O Tigeren é um Gyro Swing de 45 m, o El Grito uma torre de queda de 60 m, o SpinOsaurus uma Disk'O Coaster e o Skatteøen uma montanha-russa aquática com uma queda de 22 m. O Dino Xpedition é um safári de jipe por uma reserva de dinossauros e o Midgårdsormen, o primeiro Hot Racer do Norte da Europa, abre em 2027.",
+      "ru": "Piraten — горки Intamin высотой 32 м и скоростью 90 км/ч, Juvelen — самые длинные горки Дании (1 км) с двойным запуском, а DrageKongen — семейные подвесные горки высотой 30 м. Tigeren — Gyro Swing высотой 45 м, El Grito — башня свободного падения высотой 60 м, SpinOsaurus — Disk'O Coaster, а Skatteøen — водные горки с падением 22 м. Dino Xpedition — экскурсия на джипах по заповеднику динозавров, а Midgårdsormen, первый Hot Racer в Северной Европе, откроется в 2027 году.",
+      "zh": "Piraten是高32米、时速90公里的Intamin过山车，Juvelen是丹麦最长的过山车，全长1公里，带双弹射，DrageKongen是高30米的家庭悬挂式过山车。Tigeren是45米高的Gyro Swing，El Grito是60米高的跳楼机，SpinOsaurus是Disk'O过山车，Skatteøen是落差22米的水上过山车。Dino Xpedition是穿越恐龙保护区的吉普之旅，北欧首条Hot Racer过山车Midgårdsormen将于2027年开放。",
+      "ar": "Piraten قطار جبال روسية من Intamin بارتفاع 32 م وسرعة 90 كم/س، وJuvelen أطول قطار في الدنمارك بطول كيلومتر وبقذفين، وDrageKongen قطار معلّق عائلي بارتفاع 30 م. وTigeren أرجوحة Gyro Swing بارتفاع 45 م، وEl Grito برج سقوط بارتفاع 60 م، وSpinOsaurus قطار Disk'O، وSkatteøen قطار مائي بسقوط 22 م. وDino Xpedition رحلة سفاري بالجيب عبر محمية ديناصورات، وMidgårdsormen، أول Hot Racer في شمال أوروبا، يفتتح عام 2027."
+    },
+    "ov_did_you_know_body": {
+      "en": "Midgårdsormen, an investment of more than 14 million euros, will be the park's 10th coaster and the first to turn riders upside down, with 3 inversions and 603 m of track, as part of a 15,000 m² expansion of Vikingeland. El Grito was named best new ride in Europe in 2024. Juvelen is Denmark's longest coaster and its only double-launch coaster.",
+      "es": "Midgårdsormen, una inversión de más de 14 millones de euros, será la décima montaña rusa del parque y la primera que pone a los pasajeros boca abajo, con 3 inversiones y 603 m de recorrido, dentro de una ampliación de 15.000 m² de Vikingeland. El Grito fue elegida mejor atracción nueva de Europa en 2024. Juvelen es la más larga de Dinamarca y la única de doble lanzamiento.",
+      "fr": "Midgårdsormen, un investissement de plus de 14 millions d'euros, sera le dixième coaster du parc et le premier à retourner les passagers, avec 3 inversions et 603 m de parcours, dans le cadre d'une extension de 15 000 m² de Vikingeland. El Grito a été élue meilleure nouvelle attraction d'Europe en 2024. Juvelen est le plus long coaster du Danemark et le seul à double lancement.",
+      "de": "Midgårdsormen, eine Investition von über 14 Millionen Euro, wird die zehnte Achterbahn des Parks und die erste mit Überkopffahrten, mit 3 Inversionen und 603 m Strecke, im Rahmen einer 15.000 m² großen Erweiterung von Vikingeland. El Grito wurde 2024 zur besten Neuheit Europas gekürt. Juvelen ist Dänemarks längste und einzige Achterbahn mit zwei Katapultstarts.",
+      "it": "Midgårdsormen, un investimento di oltre 14 milioni di euro, sarà la decima montagna russa del parco e la prima a capovolgere i passeggeri, con 3 inversioni e 603 m di percorso, nell'ambito di un ampliamento di 15.000 m² di Vikingeland. El Grito è stata premiata come migliore novità d'Europa nel 2024. Juvelen è la più lunga montagna russa della Danimarca e l'unica a doppio lancio.",
+      "nl": "Midgårdsormen, een investering van ruim 14 miljoen euro, wordt de tiende achtbaan van het park en de eerste die rijders ondersteboven draait, met 3 inversies en 603 m baan, als onderdeel van een uitbreiding van Vikingeland met 15.000 m². El Grito werd in 2024 uitgeroepen tot beste nieuwe attractie van Europa. Juvelen is de langste en enige achtbaan van Denemarken met twee lanceringen.",
+      "pt": "O Midgårdsormen, um investimento de mais de 14 milhões de euros, será a décima montanha-russa do parque e a primeira a pôr os passageiros de cabeça para baixo, com 3 inversões e 603 m de percurso, numa ampliação de 15 000 m² da Vikingeland. O El Grito foi eleito a melhor novidade da Europa em 2024. O Juvelen é a mais longa e a única montanha-russa de duplo lançamento da Dinamarca.",
+      "ru": "Midgårdsormen, инвестиция более 14 млн евро, станет десятыми горками парка и первыми, где гости окажутся вверх ногами: 3 инверсии и 603 м трассы в рамках расширения Vikingeland на 15 000 м². El Grito в 2024 году признали лучшей новинкой Европы. Juvelen — самые длинные и единственные в Дании горки с двойным запуском.",
+      "zh": "Midgårdsormen投资超过1400万欧元，将成为乐园的第十条过山车，也是第一条让游客倒挂的过山车，有3次翻转、轨道长603米，是Vikingeland占地1.5万平方米扩建工程的一部分。El Grito在2024年被评为欧洲最佳新项目。Juvelen是丹麦最长、也是唯一带双弹射的过山车。",
+      "ar": "سيكون Midgårdsormen، باستثمار يتجاوز 14 مليون يورو، عاشر قطار جبال روسية في المتنزه وأول قطار يقلب الركاب رأساً على عقب، بـ3 انقلابات ومسار طوله 603 م، ضمن توسعة مساحتها 15 ألف م² لمنطقة Vikingeland. وقد نال El Grito لقب أفضل لعبة جديدة في أوروبا لعام 2024. أما Juvelen فهو أطول قطار جبال روسية في الدنمارك والوحيد بقذفين."
+    },
+    "ov_plan_body": {
+      "en": "Djurs Sommerland is closed for the winter and reopens in April 2027; the exact date and the 2027 prices have not been announced yet (the 2026 season started on 30 March, and a day ticket cost about 375 DKK in high season). Children under 3 enter free, and every ride is included once you have paid admission. Bring your own food or order a barbecue package, and get your height measured at the Information Desk to receive an armband. In autumn the park opens for Magical Halloween with After Dark until 9 pm, and the Vandland water park runs in summer only.",
+      "es": "Djurs Sommerland está cerrado por invierno y reabrirá en abril de 2027; la fecha exacta y los precios de 2027 aún no se han anunciado (la temporada de 2026 empezó el 30 de marzo y una entrada de un día costaba unas 375 DKK en temporada alta). Los menores de 3 años entran gratis y todas las atracciones están incluidas al pagar la entrada. Puedes traer tu propia comida o pedir un paquete de barbacoa, y medirte en el mostrador de información para recibir una pulsera con tu altura. En otoño el parque abre para Magical Halloween con After Dark hasta las 21:00, y el parque acuático Vandland solo funciona en verano.",
+      "fr": "Djurs Sommerland est fermé pour l'hiver et rouvrira en avril 2027 ; la date exacte et les tarifs 2027 ne sont pas encore annoncés (la saison 2026 a commencé le 30 mars et un billet d'un jour coûtait environ 375 DKK en haute saison). Les enfants de moins de 3 ans entrent gratuitement et toutes les attractions sont incluses une fois l'entrée payée. Vous pouvez apporter votre pique-nique ou commander un forfait barbecue, et faire mesurer votre taille à l'accueil pour recevoir un bracelet. En automne, le parc ouvre pour Magical Halloween avec After Dark jusqu'à 21 h, et le parc aquatique Vandland ne fonctionne qu'en été.",
+      "de": "Djurs Sommerland ist im Winter geschlossen und öffnet im April 2027 wieder; das genaue Datum und die Preise für 2027 stehen noch nicht fest (die Saison 2026 begann am 30. März, eine Tageskarte kostete in der Hochsaison etwa 375 DKK). Kinder unter 3 Jahren haben freien Eintritt, und alle Fahrgeschäfte sind nach dem Eintritt inklusive. Man kann eigenes Essen mitbringen oder ein Grillpaket bestellen und sich am Informationsschalter messen lassen, um ein Armband mit der Körpergröße zu erhalten. Im Herbst öffnet der Park für Magical Halloween mit After Dark bis 21 Uhr, und der Wasserpark Vandland läuft nur im Sommer.",
+      "it": "Djurs Sommerland è chiuso per l'inverno e riaprirà ad aprile 2027; la data esatta e i prezzi del 2027 non sono ancora stati annunciati (la stagione 2026 è iniziata il 30 marzo e un biglietto giornaliero costava circa 375 DKK in alta stagione). I bambini sotto i 3 anni entrano gratis e tutte le attrazioni sono incluse una volta pagato l'ingresso. Puoi portare il tuo cibo o ordinare un pacchetto barbecue, e farti misurare al banco informazioni per ricevere un braccialetto con la tua altezza. In autunno il parco apre per Magical Halloween con After Dark fino alle 21:00, e il parco acquatico Vandland funziona solo in estate.",
+      "nl": "Djurs Sommerland is in de winter gesloten en opent in april 2027 weer; de exacte datum en de prijzen voor 2027 zijn nog niet bekend (het seizoen 2026 begon op 30 maart en een dagkaart kostte in het hoogseizoen ongeveer 375 DKK). Kinderen onder 3 jaar zijn gratis en alle attracties zijn inbegrepen zodra je toegang hebt betaald. Je kunt eigen eten meenemen of een barbecuepakket bestellen en je laten meten bij de informatiebalie voor een armband met je lengte. In de herfst opent het park voor Magical Halloween met After Dark tot 21:00 uur, en het waterpark Vandland draait alleen in de zomer.",
+      "pt": "O Djurs Sommerland está fechado no inverno e reabre em abril de 2027; a data exata e os preços de 2027 ainda não foram anunciados (a época de 2026 começou a 30 de março e um bilhete de um dia custava cerca de 375 DKK na época alta). As crianças com menos de 3 anos entram grátis e todas as atrações estão incluídas depois de pagar a entrada. Pode levar a sua própria comida ou encomendar um pacote de churrasco, e medir a sua altura no balcão de informações para receber uma pulseira. No outono o parque abre para o Magical Halloween com After Dark até às 21:00, e o parque aquático Vandland só funciona no verão.",
+      "ru": "Djurs Sommerland закрыт на зиму и снова откроется в апреле 2027 года; точная дата и цены на 2027 год пока не объявлены (сезон 2026 года начался 30 марта, дневной билет в высокий сезон стоил около 375 DKK). Дети до 3 лет входят бесплатно, а все аттракционы включены в стоимость входа. Можно приносить с собой еду или заказать барбекю-набор, а на стойке информации измерить рост и получить браслет. Осенью парк открывается на Magical Halloween с After Dark до 21:00, а аквапарк Vandland работает только летом.",
+      "zh": "Djurs Sommerland冬季闭园，将于2027年4月重新开放；具体日期和2027年票价尚未公布（2026年赛季于3月30日开园，旺季一日票约375丹麦克朗）。3岁以下儿童免费入园，付费入园后所有项目均可免费游玩。可以自带食物或订购烧烤套餐，并在问讯处量身高领取身高手环。秋季乐园会举办Magical Halloween，After Dark延长至晚上9点，Vandland水上乐园仅夏季运营。",
+      "ar": "Djurs Sommerland مغلق في الشتاء وسيعاود الافتتاح في أبريل 2027؛ لم يُعلن بعد الموعد الدقيق ولا أسعار 2027 (بدأ موسم 2026 في 30 مارس وكانت تذكرة اليوم الواحد نحو 375 كرونة دنماركية في موسم الذروة). يدخل الأطفال دون سن 3 سنوات مجاناً وتشمل التذكرة جميع الألعاب. يمكنك إحضار طعامك أو طلب باقة شواء، وقياس طولك عند مكتب المعلومات للحصول على سوار بطولك. في الخريف يفتح المتنزه لفعالية Magical Halloween مع After Dark حتى التاسعة مساءً، ولا يعمل المتنزه المائي Vandland إلا في الصيف."
+    },
+    "ov_photos_body": {
+      "en": "Piraten's pirate-ship theming and DrageKongen's dangling feet make strong coaster shots, and Tigeren's 45 m swing and El Grito's 60 m tower stand out on the skyline. Dinosaurland and the giant dinosaur skeleton on SpinOsaurus are good for family photos, and in October the 40,000 pumpkins of Magical Halloween and the After Dark lights add colour.",
+      "es": "La ambientación pirata de Piraten y los pies colgando en DrageKongen dan buenas fotos de montañas rusas, y el columpio de 45 m de Tigeren y la torre de 60 m de El Grito destacan en el horizonte. Dinosaurland y el gigantesco esqueleto de dinosaurio de SpinOsaurus son ideales para fotos familiares, y en octubre las 40.000 calabazas de Magical Halloween y las luces de After Dark añaden color.",
+      "fr": "Le décor de bateau pirate de Piraten et les jambes dans le vide de DrageKongen donnent de belles photos de coasters, et la balançoire de 45 m de Tigeren et la tour de 60 m d'El Grito se détachent à l'horizon. Dinosaurland et le squelette géant de dinosaure de SpinOsaurus conviennent aux photos de famille, et en octobre les 40 000 citrouilles de Magical Halloween et les lumières d'After Dark ajoutent de la couleur.",
+      "de": "Piratens Piratenschiff-Thematisierung und DrageKongens baumelnde Füße ergeben starke Coaster-Fotos, und Tigerens 45-m-Schaukel und El Gritos 60-m-Turm ragen aus der Skyline heraus. Dinosaurland und das riesige Dinosaurierskelett von SpinOsaurus eignen sich für Familienfotos, und im Oktober bringen die 40.000 Kürbisse von Magical Halloween und die Lichter von After Dark Farbe ins Spiel.",
+      "it": "L'ambientazione da nave pirata di Piraten e i piedi penzolanti di DrageKongen regalano belle foto di montagne russe, mentre l'altalena di 45 m di Tigeren e la torre di 60 m di El Grito spiccano all'orizzonte. Dinosaurland e il gigantesco scheletro di dinosauro di SpinOsaurus sono ideali per le foto di famiglia, e a ottobre le 40.000 zucche di Magical Halloween e le luci di After Dark aggiungono colore.",
+      "nl": "De piratenschipthematisering van Piraten en de bungelende voeten bij DrageKongen geven sterke achtbaanfoto's, en de 45 m hoge schommel van Tigeren en de 60 m hoge toren van El Grito steken af tegen de horizon. Dinosaurland en het gigantische dinosaurusskelet van SpinOsaurus zijn mooi voor gezinsfoto's, en in oktober geven de 40.000 pompoenen van Magical Halloween en de lichtjes van After Dark extra kleur.",
+      "pt": "A temática de navio pirata do Piraten e os pés a balançar do DrageKongen dão boas fotos de montanhas-russas, e o baloiço de 45 m do Tigeren e a torre de 60 m do El Grito destacam-se no horizonte. A Dinosaurland e o esqueleto gigante de dinossauro do SpinOsaurus são ótimos para fotos de família, e em outubro as 40 000 abóboras do Magical Halloween e as luzes do After Dark acrescentam cor.",
+      "ru": "Пиратская тематика Piraten и болтающиеся ноги на DrageKongen дают эффектные кадры горок, а 45-метровые качели Tigeren и 60-метровая башня El Grito выделяются на горизонте. Dinosaurland и гигантский скелет динозавра на SpinOsaurus хороши для семейных фото, а в октябре 40 000 тыкв Magical Halloween и огни After Dark добавляют красок.",
+      "zh": "Piraten的海盗船主题布景和DrageKongen悬空的双腿都是拍摄过山车的好题材，Tigeren 45米高的摆锤和El Grito 60米高的跳楼机在天际线上格外醒目。Dinosaurland和SpinOsaurus上的巨型恐龙骨架适合拍家庭照，10月的Magical Halloween有4万个南瓜，After Dark的灯光也会增添色彩。",
+      "ar": "تمنح أجواء سفينة القراصنة في Piraten والأرجل المتدلية في DrageKongen لقطات رائعة للقطارات، وتبرز أرجوحة Tigeren بارتفاع 45 م وبرج El Grito بارتفاع 60 م في الأفق. وتناسب Dinosaurland وهيكل الديناصور العملاق في SpinOsaurus الصور العائلية، وفي أكتوبر تضيف 40 ألف يقطينة في Magical Halloween وأضواء After Dark مزيداً من الألوان."
+    }
+  },
+  "attractions": {
+    "piraten": {
+      "desc": {
+        "en": "An Intamin steel coaster in Piratland, 32 m high and 90 km/h over 755 m of track, opened in 2008 and described by the park as one of the best roller coasters in the world. Min 140cm.",
+        "es": "Una montaña rusa de acero de Intamin en Piratland, de 32 m de altura y 90 km/h en 755 m de recorrido, inaugurada en 2008 y descrita por el parque como una de las mejores del mundo. Mín. 140cm.",
+        "fr": "Un coaster en acier d'Intamin à Piratland, haut de 32 m et atteignant 90 km/h sur 755 m de parcours, ouvert en 2008 et présenté par le parc comme l'un des meilleurs du monde. Min 140cm.",
+        "de": "Ein Stahl-Coaster von Intamin in Piratland, 32 m hoch und 90 km/h schnell auf 755 m Strecke, 2008 eröffnet und vom Park als einer der besten Coaster der Welt bezeichnet. Min 140cm.",
+        "it": "Una montagna russa in acciaio di Intamin a Piratland, alta 32 m e a 90 km/h su 755 m di percorso, aperta nel 2008 e definita dal parco una delle migliori al mondo. Min 140cm.",
+        "nl": "Een stalen achtbaan van Intamin in Piratland, 32 m hoog en 90 km/u over 755 m baan, geopend in 2008 en door het park omschreven als een van de beste achtbanen ter wereld. Min 140cm.",
+        "pt": "Uma montanha-russa de aço da Intamin em Piratland, com 32 m de altura e 90 km/h em 755 m de percurso, inaugurada em 2008 e descrita pelo parque como uma das melhores do mundo. Mín. 140cm.",
+        "ru": "Стальные горки Intamin в Piratland высотой 32 м и скоростью 90 км/ч на трассе длиной 755 м, открыты в 2008 году; парк называет их одними из лучших в мире. Рост от 140 см.",
+        "zh": "Piratland的Intamin钢制过山车，高32米，轨道长755米，时速90公里，2008年开放，被乐园称为世界上最好的过山车之一。 最低身高140厘米。",
+        "ar": "قطار جبال روسية فولاذي من Intamin في Piratland بارتفاع 32 م وسرعة 90 كم/س على مسار طوله 755 م، افتُتح عام 2008 ويصفه المتنزه بأنه من أفضل قطارات الجبال الروسية في العالم. الحد الأدنى 140 سم."
+      }
+    },
+    "juvelen": {
+      "desc": {
+        "en": "Denmark's longest roller coaster: a 1 km Intamin double-launch coaster with ATV-style trains reaching 85 km/h in Mexicoland, opened in 2013. Riders between 120 and 132 cm need an adult. Min 120cm.",
+        "es": "La montaña rusa más larga de Dinamarca: 1 km con doble lanzamiento de Intamin y trenes con forma de quad que alcanzan 85 km/h en Mexicoland, inaugurada en 2013. De 120 a 132 cm, solo con un adulto. Mín. 120cm.",
+        "fr": "Le plus long coaster du Danemark : 1 km à double lancement signé Intamin, avec des trains en forme de quads atteignant 85 km/h à Mexicoland, ouvert en 2013. Entre 120 et 132 cm, uniquement avec un adulte. Min 120cm.",
+        "de": "Dänemarks längste Achterbahn: ein 1 km langer Intamin-Coaster mit zwei Katapultstarts und quadähnlichen Zügen bis 85 km/h in Mexicoland, 2013 eröffnet. Zwischen 120 und 132 cm nur mit einem Erwachsenen. Min 120cm.",
+        "it": "La montagna russa più lunga della Danimarca: 1 km a doppio lancio di Intamin, con treni a forma di quad che raggiungono 85 km/h a Mexicoland, aperta nel 2013. Tra 120 e 132 cm solo con un adulto. Min 120cm.",
+        "nl": "De langste achtbaan van Denemarken: een kilometer lange Intamin-coaster met twee lanceringen en quadvormige treinen tot 85 km/u in Mexicoland, geopend in 2013. Tussen 120 en 132 cm alleen met een volwassene. Min 120cm.",
+        "pt": "A montanha-russa mais longa da Dinamarca, com 1 km, duplo lançamento da Intamin e comboios em forma de quad que atingem 85 km/h em Mexicoland, inaugurada em 2013. Entre 120 e 132 cm, só com um adulto. Mín. 120cm.",
+        "ru": "Самые длинные горки Дании: километровая трасса Intamin с двойным запуском и поездами в виде квадроциклов, скорость до 85 км/ч, Mexicoland, открыты в 2013 году. Рост 120–132 см — только со взрослым. Рост от 120 см.",
+        "zh": "丹麦最长的过山车，Intamin制造的双弹射过山车，全长1公里，列车形似四轮摩托，时速最高85公里，位于Mexicoland，2013年开放。身高120至132厘米需成人陪同。 最低身高120厘米。",
+        "ar": "أطول قطار جبال روسية في الدنمارك بطول كيلومتر واحد، من Intamin بقذفين وعربات تشبه الدراجات الرباعية وبسرعة تصل إلى 85 كم/س في Mexicoland، افتُتح عام 2013. من 120 إلى 132 سم مع شخص بالغ فقط. الحد الأدنى 120 سم."
+      }
+    },
+    "dragekongen": {
+      "desc": {
+        "en": "A family suspended coaster from Intamin in Wild Asia, with legs dangling free, 30 m high, 85 km/h and 825 m of track, opened in 2017. Under 130 cm only with an adult. Min 120cm.",
+        "es": "Una montaña rusa suspendida familiar de Intamin en Wild Asia, con las piernas colgando, de 30 m de altura, 85 km/h y 825 m de recorrido, inaugurada en 2017. Menores de 130 cm, solo con un adulto. Mín. 120cm.",
+        "fr": "Un coaster suspendu familial d'Intamin à Wild Asia, jambes dans le vide, haut de 30 m, 85 km/h sur 825 m de parcours, ouvert en 2017. Sous 130 cm, uniquement avec un adulte. Min 120cm.",
+        "de": "Ein familienfreundlicher Suspended Coaster von Intamin in Wild Asia mit frei baumelnden Beinen, 30 m hoch, 85 km/h schnell auf 825 m Strecke, 2017 eröffnet. Unter 130 cm nur mit Erwachsenem. Min 120cm.",
+        "it": "Una montagna russa sospesa per famiglie di Intamin a Wild Asia, con le gambe nel vuoto, alta 30 m, a 85 km/h su 825 m di percorso, aperta nel 2017. Sotto i 130 cm solo con un adulto. Min 120cm.",
+        "nl": "Een familie-suspended coaster van Intamin in Wild Asia met vrij bungelende benen, 30 m hoog en 85 km/u over 825 m baan, geopend in 2017. Onder 130 cm alleen met een volwassene. Min 120cm.",
+        "pt": "Uma montanha-russa suspensa familiar da Intamin em Wild Asia, com as pernas a balançar no ar, com 30 m de altura, 85 km/h e 825 m de percurso, inaugurada em 2017. Abaixo de 130 cm, só com um adulto. Mín. 120cm.",
+        "ru": "Семейные подвесные горки Intamin в Wild Asia: ноги свободно болтаются, высота 30 м, скорость 85 км/ч, трасса 825 м; открыты в 2017 году. Ниже 130 см — только со взрослым. Рост от 120 см.",
+        "zh": "Wild Asia区Intamin制造的家庭悬挂式过山车，双腿悬空，高30米，轨道长825米，时速85公里，2017年开放。身高不足130厘米需成人陪同。 最低身高120厘米。",
+        "ar": "قطار جبال روسية معلّق عائلي من Intamin في Wild Asia تتدلى فيه الأرجل بحرية، بارتفاع 30 م وسرعة 85 كم/س على مسار طوله 825 م، افتُتح عام 2017. من هم دون 130 سم مع شخص بالغ فقط. الحد الأدنى 120 سم."
+      }
+    },
+    "spinosaurus": {
+      "desc": {
+        "en": "The only Disk'O Coaster in Denmark: you spin on a huge dinosaur skeleton, travelling back and forth at up to 70 km/h and up to 15 m high on a 92 m track in Dinosaurland, opened in 2023. Min 120cm.",
+        "es": "La única Disk'O Coaster de Dinamarca: giras sobre un enorme esqueleto de dinosaurio, yendo y viniendo a hasta 70 km/h y hasta 15 m de altura, en un recorrido de 92 m en Dinosaurland, inaugurada en 2023. Mín. 120cm.",
+        "fr": "Le seul Disk'O Coaster du Danemark : on tourne sur un immense squelette de dinosaure, en allers-retours jusqu'à 70 km/h et 15 m de haut, sur 92 m de parcours à Dinosaurland, ouvert en 2023. Min 120cm.",
+        "de": "Der einzige Disk'O Coaster Dänemarks: Man dreht sich auf einem riesigen Dinosaurierskelett und pendelt mit bis zu 70 km/h bis zu 15 m hoch, auf 92 m Strecke in Dinosaurland, 2023 eröffnet. Min 120cm.",
+        "it": "L'unica Disk'O Coaster della Danimarca: si gira su un enorme scheletro di dinosauro, avanti e indietro fino a 70 km/h e 15 m di altezza, su 92 m di percorso a Dinosaurland, aperta nel 2023. Min 120cm.",
+        "nl": "De enige Disk'O Coaster van Denemarken: je draait op een enorm dinosaurusskelet heen en weer tot 70 km/u en 15 m hoog, over 92 m baan in Dinosaurland, geopend in 2023. Min 120cm.",
+        "pt": "A única Disk'O Coaster da Dinamarca: gira-se sobre um enorme esqueleto de dinossauro, para a frente e para trás a até 70 km/h e 15 m de altura, em 92 m de percurso em Dinosaurland, inaugurada em 2023. Mín. 120cm.",
+        "ru": "Единственный в Дании Disk'O Coaster: вы вращаетесь на огромном скелете динозавра, двигаясь вперёд и назад со скоростью до 70 км/ч на высоту до 15 м по трассе 92 м в Dinosaurland; открыт в 2023 году. Рост от 120 см.",
+        "zh": "丹麦唯一的Disk'O过山车，在巨大的恐龙骨架上旋转往返，时速最高70公里，最高升至15米，轨道长92米，位于Dinosaurland，2023年开放。 最低身高120厘米。",
+        "ar": "القطار الوحيد من نوع Disk'O في الدنمارك: تدور على هيكل ديناصور ضخم وتتحرك ذهاباً وإياباً بسرعة تصل إلى 70 كم/س وارتفاع 15 م على مسار طوله 92 م في Dinosaurland، افتُتح عام 2023. الحد الأدنى 120 سم."
+      }
+    },
+    "tigeren": {
+      "desc": {
+        "en": "Denmark's biggest Gyro Swing from Intamin, which swings riders 45 m into the air at up to 100 km/h in Wild Asia. Strobe lights are used during After Dark.",
+        "es": "El mayor Gyro Swing de Dinamarca, de Intamin, que eleva a los pasajeros 45 m a hasta 100 km/h en Wild Asia. Durante After Dark se usan luces estroboscópicas.",
+        "fr": "Le plus grand Gyro Swing du Danemark, signé Intamin, qui balance les passagers à 45 m de haut jusqu'à 100 km/h à Wild Asia. Des stroboscopes sont utilisés pendant After Dark.",
+        "de": "Dänemarks größte Gyro Swing von Intamin, die Fahrgäste in Wild Asia bis zu 45 m hoch und mit bis zu 100 km/h schwingen lässt. Bei After Dark kommen Stroboskoplichter zum Einsatz.",
+        "it": "Il più grande Gyro Swing della Danimarca, di Intamin, che fa oscillare i passeggeri fino a 45 m di altezza e a 100 km/h a Wild Asia. Durante After Dark si usano luci stroboscopiche.",
+        "nl": "De grootste Gyro Swing van Denemarken, van Intamin, die rijders in Wild Asia tot 45 m hoog en met tot 100 km/u laat zwaaien. Tijdens After Dark worden stroboscooplichten gebruikt.",
+        "pt": "O maior Gyro Swing da Dinamarca, da Intamin, que balança os passageiros a 45 m de altura e até 100 km/h em Wild Asia. Durante o After Dark são usadas luzes estroboscópicas.",
+        "ru": "Крупнейший в Дании Gyro Swing от Intamin: в Wild Asia пассажиров раскачивает на высоту 45 м со скоростью до 100 км/ч. Во время After Dark используются стробоскопы.",
+        "zh": "丹麦最大的Intamin Gyro Swing，在Wild Asia把乘客荡到45米高空，时速最高100公里。After Dark期间会使用频闪灯。",
+        "ar": "أكبر أرجوحة Gyro Swing في الدنمارك من Intamin، تُرجح الركاب إلى ارتفاع 45 م وبسرعة تصل إلى 100 كم/س في Wild Asia. تُستخدم أضواء وامضة خلال After Dark."
+      }
+    },
+    "skatteoen": {
+      "desc": {
+        "en": "Northern Europe's biggest water coaster from Mack Rides, with 455 m of track, a 22 m drop and a big splash at the end, in Piratland, opened in 2011. Under 130 cm only with an adult. Min 110cm.",
+        "es": "La mayor montaña rusa acuática del norte de Europa, de Mack Rides, con 455 m de recorrido, una caída de 22 m y un gran chapuzón final, en Piratland, inaugurada en 2011. Menores de 130 cm, solo con un adulto. Mín. 110cm.",
+        "fr": "Le plus grand coaster aquatique d'Europe du Nord, signé Mack Rides, avec 455 m de parcours, une chute de 22 m et une énorme éclaboussure finale, à Piratland, ouvert en 2011. Sous 130 cm, uniquement avec un adulte. Min 110cm.",
+        "de": "Nordeuropas größte Wasserachterbahn von Mack Rides mit 455 m Strecke, 22 m tiefem Abfall und einem riesigen Splash am Ende, in Piratland, 2011 eröffnet. Unter 130 cm nur mit Erwachsenem. Min 110cm.",
+        "it": "La più grande montagna russa acquatica del Nord Europa, di Mack Rides, con 455 m di percorso, una caduta di 22 m e un grande splash finale, a Piratland, aperta nel 2011. Sotto i 130 cm solo con un adulto. Min 110cm.",
+        "nl": "De grootste waterachtbaan van Noord-Europa, van Mack Rides, met 455 m baan, een val van 22 m en een enorme splash aan het eind, in Piratland, geopend in 2011. Onder 130 cm alleen met een volwassene. Min 110cm.",
+        "pt": "A maior montanha-russa aquática do Norte da Europa, da Mack Rides, com 455 m de percurso, uma queda de 22 m e um grande mergulho final, em Piratland, inaugurada em 2011. Abaixo de 130 cm, só com um adulto. Mín. 110cm.",
+        "ru": "Крупнейшие в Северной Европе водные горки от Mack Rides: трасса 455 м, падение 22 м и мощный всплеск в конце, Piratland; открыты в 2011 году. Ниже 130 см — только со взрослым. Рост от 110 см.",
+        "zh": "北欧最大的Mack Rides水上过山车，轨道长455米，有22米落差和结尾的巨大水花，位于Piratland，2011年开放。身高不足130厘米需成人陪同。 最低身高110厘米。",
+        "ar": "أكبر قطار جبال روسية مائي في شمال أوروبا من Mack Rides، بمسار طوله 455 م وسقوط 22 م وانفجار مائي كبير في النهاية، في Piratland، افتُتح عام 2011. من هم دون 130 سم مع شخص بالغ فقط. الحد الأدنى 110 سم."
+      }
+    },
+    "el_grito": {
+      "desc": {
+        "en": "A 60 m Funtime drop tower in Mexicoland, the park's tallest ride, reaching 100 km/h, opened in 2024 and named best new ride in Europe 2024. Maximum weight 130 kg. Min 140cm.",
+        "es": "Una torre de caída de Funtime de 60 m en Mexicoland, la atracción más alta del parque, que alcanza 100 km/h, inaugurada en 2024 y elegida mejor atracción nueva de Europa en 2024. Peso máximo: 130 kg. Mín. 140cm.",
+        "fr": "Une tour de chute Funtime de 60 m à Mexicoland, l'attraction la plus haute du parc, atteignant 100 km/h, ouverte en 2024 et élue meilleure nouvelle attraction d'Europe 2024. Poids maximal : 130 kg. Min 140cm.",
+        "de": "Ein 60 m hoher Funtime-Freifallturm in Mexicoland, das höchste Fahrgeschäft des Parks mit bis zu 100 km/h, 2024 eröffnet und zur besten Neuheit Europas 2024 gekürt. Höchstgewicht 130 kg. Min 140cm.",
+        "it": "Una torre di caduta Funtime di 60 m a Mexicoland, l'attrazione più alta del parco, che raggiunge 100 km/h, aperta nel 2024 e premiata come migliore novità d'Europa 2024. Peso massimo 130 kg. Min 140cm.",
+        "nl": "Een 60 m hoge Funtime-valtoren in Mexicoland, de hoogste attractie van het park met 100 km/u, geopend in 2024 en uitgeroepen tot beste nieuwe attractie van Europa in 2024. Maximaal gewicht 130 kg. Min 140cm.",
+        "pt": "Uma torre de queda Funtime de 60 m em Mexicoland, a atração mais alta do parque, que atinge 100 km/h, inaugurada em 2024 e eleita a melhor novidade da Europa em 2024. Peso máximo: 130 kg. Mín. 140cm.",
+        "ru": "60-метровая башня свободного падения Funtime в Mexicoland, самый высокий аттракцион парка, скорость до 100 км/ч; открыта в 2024 году и признана лучшей новинкой Европы 2024. Максимальный вес — 130 кг. Рост от 140 см.",
+        "zh": "Mexicoland的60米高Funtime跳楼机，是乐园最高的游乐项目，时速最高100公里，2024年开放，并获评2024年欧洲最佳新项目。最大体重130公斤。 最低身高140厘米。",
+        "ar": "برج سقوط من Funtime بارتفاع 60 م في Mexicoland، أعلى لعبة في المتنزه وتصل سرعتها إلى 100 كم/س، افتُتح عام 2024 ونال لقب أفضل لعبة جديدة في أوروبا لعام 2024. الحد الأقصى للوزن 130 كغ. الحد الأدنى 140 سم."
+      }
+    },
+    "rio_grande_rafting": {
+      "desc": {
+        "en": "A river-rapids ride from Interlink in Westernland with 6-person rafts, a 500 m course, a tunnel and an Indian village, opened in 1998. You will get wet. Under 140 cm only with an adult. Min 90cm.",
+        "es": "Una atracción de rápidos de Interlink en Westernland con balsas de 6 personas, 500 m de recorrido, un túnel y un poblado indio, inaugurada en 1998. Te mojarás. Menores de 140 cm, solo con un adulto. Mín. 90cm.",
+        "fr": "Une rivière rapide d'Interlink à Westernland avec des bouées de 6 personnes, 500 m de parcours, un tunnel et un village indien, ouverte en 1998. Vous serez mouillé. Sous 140 cm, uniquement avec un adulte. Min 90cm.",
+        "de": "Eine Wildwasserbahn von Interlink in Westernland mit 6-Personen-Booten, 500 m Strecke, einem Tunnel und einem Indianerdorf, 1998 eröffnet. Man wird nass. Unter 140 cm nur mit Erwachsenem. Min 90cm.",
+        "it": "Una rapida fluviale di Interlink a Westernland con gommoni da 6 persone, 500 m di percorso, un tunnel e un villaggio indiano, aperta nel 1998. Ci si bagna. Sotto i 140 cm solo con un adulto. Min 90cm.",
+        "nl": "Een wildwaterbaan van Interlink in Westernland met boten voor 6 personen, 500 m baan, een tunnel en een indianendorp, geopend in 1998. Je wordt nat. Onder 140 cm alleen met een volwassene. Min 90cm.",
+        "pt": "Uma atração de rápidos da Interlink em Westernland com botes para 6 pessoas, 500 m de percurso, um túnel e uma aldeia indígena, inaugurada em 1998. Vai ficar molhado. Abaixo de 140 cm, só com um adulto. Mín. 90cm.",
+        "ru": "Сплав по бурной реке от Interlink в Westernland: плоты на 6 человек, трасса 500 м, туннель и индейская деревня; открыт в 1998 году. Вы наверняка промокнете. Ниже 140 см — только со взрослым. Рост от 90 см.",
+        "zh": "Westernland的Interlink激流泛舟项目，6人木筏，全程500米，途经隧道和印第安村落，1998年开放，一定会被淋湿。身高不足140厘米需成人陪同。 最低身高90厘米。",
+        "ar": "لعبة مياه هائجة من Interlink في Westernland بقوارب تتسع لستة أشخاص ومسار 500 م ونفق وقرية هندية، افتُتحت عام 1998. ستبتل حتماً. من هم دون 140 سم مع شخص بالغ فقط. الحد الأدنى 90 سم."
+      }
+    },
+    "piratfisken": {
+      "desc": {
+        "en": "A junior log flume from ABC Rides in Piratland, 150 m long with a 5 m drop, opened in 2009. Water splashes as you travel along the Amazon River past hungry piranhas.",
+        "es": "Una atracción de troncos infantil de ABC Rides en Piratland, de 150 m con una caída de 5 m, inaugurada en 2009. Salpica agua mientras navegas por el río Amazonas entre pirañas hambrientas.",
+        "fr": "Un petit tronc d'eau d'ABC Rides à Piratland, long de 150 m avec une chute de 5 m, ouvert en 2009. L'eau éclabousse sur le fleuve Amazone, entouré de piranhas affamés.",
+        "de": "Eine Kinder-Wildwasserbahn von ABC Rides in Piratland, 150 m lang mit 5 m Abfall, 2009 eröffnet. Auf dem Amazonas spritzt das Wasser, während hungrige Piranhas lauern.",
+        "it": "Un piccolo tronchi d'acqua di ABC Rides a Piratland, lungo 150 m con una caduta di 5 m, aperto nel 2009. L'acqua schizza lungo il Rio delle Amazzoni tra piranha affamati.",
+        "nl": "Een kleine boomstamattractie van ABC Rides in Piratland, 150 m lang met een val van 5 m, geopend in 2009. Het water spat op terwijl je over de Amazone vaart tussen hongerige piranha's.",
+        "pt": "Um pequeno tobogã de troncos da ABC Rides em Piratland, com 150 m e uma queda de 5 m, inaugurado em 2009. A água espirra enquanto se navega no rio Amazonas entre piranhas famintas.",
+        "ru": "Небольшой аттракцион со сплавом на брёвнах от ABC Rides в Piratland: трасса 150 м, падение 5 м; открыт в 2009 году. Брызги летят, пока вы плывёте по Амазонке среди голодных пираний.",
+        "zh": "Piratland的ABC Rides儿童圆木漂流，全长150米，落差5米，2009年开放。你会沿着亚马逊河前行，水花四溅，周围是饥饿的食人鱼。",
+        "ar": "لعبة جذوع مائية للصغار من ABC Rides في Piratland بطول 150 م وسقوط 5 م، افتُتحت عام 2009. يتناثر الماء أثناء الإبحار في نهر الأمازون بين أسماك البيرانا الجائعة."
+      }
+    },
+    "sablen": {
+      "desc": {
+        "en": "Denmark's only tilting drop tower, from ABC Rides in Piratland: riders are lifted about 11 m and swung from side to side as Sablen fights a skeleton's claw, opened in 2010. Under 120 cm only with an adult. Min 110cm.",
+        "es": "La única torre de caída inclinable de Dinamarca, de ABC Rides en Piratland: los pasajeros suben unos 11 m y se balancean de lado a lado mientras Sablen lucha contra la garra de un esqueleto, inaugurada en 2010. Menores de 120 cm, solo con un adulto. Mín. 110cm.",
+        "fr": "La seule tour de chute inclinable du Danemark, signée ABC Rides à Piratland : les passagers sont hissés à environ 11 m et balancés de côté tandis que Sablen combat la griffe d'un squelette, ouverte en 2010. Sous 120 cm, uniquement avec un adulte. Min 110cm.",
+        "de": "Dänemarks einziger Kipp-Freifallturm von ABC Rides in Piratland: Die Fahrgäste werden etwa 11 m hochgehoben und hin und her geschwenkt, während Sablen gegen die Klaue eines Skeletts kämpft, 2010 eröffnet. Unter 120 cm nur mit Erwachsenem. Min 110cm.",
+        "it": "L'unica torre di caduta inclinabile della Danimarca, di ABC Rides a Piratland: i passeggeri vengono sollevati di circa 11 m e fatti oscillare da un lato all'altro mentre Sablen combatte contro l'artiglio di uno scheletro, aperta nel 2010. Sotto i 120 cm solo con un adulto. Min 110cm.",
+        "nl": "De enige kantelende valtoren van Denemarken, van ABC Rides in Piratland: rijders worden ongeveer 11 m omhoog getild en heen en weer geschommeld terwijl Sablen vecht tegen de klauw van een skelet, geopend in 2010. Onder 120 cm alleen met een volwassene. Min 110cm.",
+        "pt": "A única torre de queda inclinável da Dinamarca, da ABC Rides em Piratland: os passageiros são içados cerca de 11 m e balançados de um lado para o outro enquanto o Sablen luta contra a garra de um esqueleto, inaugurada em 2010. Abaixo de 120 cm, só com um adulto. Mín. 110cm.",
+        "ru": "Единственная в Дании наклоняющаяся башня свободного падения от ABC Rides в Piratland: пассажиров поднимают примерно на 11 м и раскачивают из стороны в сторону, пока Sablen сражается с когтем скелета; открыта в 2010 году. Ниже 120 см — только со взрослым. Рост от 110 см.",
+        "zh": "丹麦唯一的倾斜式跳楼机，ABC Rides制造，位于Piratland：乘客被升至约11米并左右摇摆，仿佛Sablen在与骷髅的爪子搏斗，2010年开放。身高不足120厘米需成人陪同。 最低身高110厘米。",
+        "ar": "برج السقوط المائل الوحيد في الدنمارك من ABC Rides في Piratland: يُرفع الركاب نحو 11 م ويُرجّحون من جانب إلى آخر بينما يقاتل Sablen مخلب هيكل عظمي، افتُتح عام 2010. من هم دون 120 سم مع شخص بالغ فقط. الحد الأدنى 110 سم."
+      }
+    },
+    "soulken": {
+      "desc": {
+        "en": "A Polyp-model spinning ride in Piratland where riders can rotate their own cars, opened in 2016, for fierce pirates young and old.",
+        "es": "Una atracción giratoria tipo Polyp en Piratland en la que los pasajeros pueden hacer girar sus propias cabinas, inaugurada en 2016, para piratas feroces de todas las edades.",
+        "fr": "Une attraction tournante de type Polyp à Piratland où l'on peut faire pivoter sa propre nacelle, ouverte en 2016, pour les pirates intrépides de tous âges.",
+        "de": "Ein Polyp-Fahrgeschäft in Piratland, bei dem man seine eigene Gondel drehen kann, 2016 eröffnet, für wilde Piraten jeden Alters.",
+        "it": "Un'attrazione rotante di tipo Polyp a Piratland in cui si può far ruotare la propria cabina, aperta nel 2016, per feroci pirati di tutte le età.",
+        "nl": "Een draaiende attractie van het type Polyp in Piratland waarin je je eigen gondel kunt laten draaien, geopend in 2016, voor felle piraten van alle leeftijden.",
+        "pt": "Uma atração giratória do tipo Polyp em Piratland em que se pode rodar a própria cabina, inaugurada em 2016, para piratas ferozes de todas as idades.",
+        "ru": "Вращающийся аттракцион типа Polyp в Piratland, где можно самим раскручивать свою кабинку; открыт в 2016 году, для отважных пиратов любого возраста.",
+        "zh": "Piratland的Polyp型旋转游乐设施，乘客可以自己转动座舱，2016年开放，适合各个年龄段的勇敢海盗。",
+        "ar": "لعبة دوّارة من طراز Polyp في Piratland يمكن فيها تدوير المقصورة بنفسك، افتُتحت عام 2016، للقراصنة الشجعان من كل الأعمار."
+      }
+    },
+    "dino_xpedition": {
+      "desc": {
+        "en": "A guided jeep safari through a dinosaur reserve in Dinosaurland, on a Metallbau Emmeln track ride opened in 2022. Watch out: a dinosaur has escaped its enclosure! Children under 110 cm only with an adult.",
+        "es": "Un safari guiado en jeep por una reserva de dinosaurios en Dinosaurland, en una atracción de Metallbau Emmeln inaugurada en 2022. ¡Cuidado: un dinosaurio se ha escapado de su recinto! Menores de 110 cm, solo con un adulto.",
+        "fr": "Un safari guidé en jeep dans une réserve de dinosaures à Dinosaurland, sur une attraction de Metallbau Emmeln ouverte en 2022. Attention : un dinosaure s'est échappé de son enclos ! Sous 110 cm, uniquement avec un adulte.",
+        "de": "Eine geführte Jeep-Safari durch ein Dinosaurier-Reservat in Dinosaurland, auf einem Fahrgeschäft von Metallbau Emmeln, 2022 eröffnet. Vorsicht: Ein Dinosaurier ist aus seinem Gehege ausgebrochen! Unter 110 cm nur mit Erwachsenem.",
+        "it": "Un safari guidato in jeep in una riserva di dinosauri a Dinosaurland, su un'attrazione di Metallbau Emmeln aperta nel 2022. Attenzione: un dinosauro è scappato dal suo recinto! Sotto i 110 cm solo con un adulto.",
+        "nl": "Een begeleide jeepsafari door een dinosaurusreservaat in Dinosaurland, op een attractie van Metallbau Emmeln die in 2022 opende. Pas op: er is een dinosaurus uit zijn verblijf ontsnapt! Onder 110 cm alleen met een volwassene.",
+        "pt": "Um safári guiado de jipe por uma reserva de dinossauros em Dinosaurland, numa atração da Metallbau Emmeln inaugurada em 2022. Atenção: um dinossauro fugiu do seu recinto! Abaixo de 110 cm, só com um adulto.",
+        "ru": "Экскурсия на джипах по заповеднику динозавров в Dinosaurland на аттракционе Metallbau Emmeln, открытом в 2022 году. Осторожно: один динозавр сбежал из вольера! Ниже 110 см — только со взрослым.",
+        "zh": "在Dinosaurland乘吉普穿越恐龙保护区的导览之旅，由Metallbau Emmeln制造，2022年开放。小心：有一只恐龙逃出了围栏！身高不足110厘米需成人陪同。",
+        "ar": "رحلة سفاري بالجيب مع مرشد عبر محمية ديناصورات في Dinosaurland، على لعبة من Metallbau Emmeln افتُتحت عام 2022. احذر: ديناصور هرب من حظيرته! من هم دون 110 سم مع شخص بالغ فقط."
+      }
+    },
+    "thors_hammer": {
+      "desc": {
+        "en": "A family bobsled coaster from Gerstlauer in Vikingeland, 16 m high and 60 km/h over 480 m of track, opened in 2002. Under 130 cm only with an adult. Min 100cm.",
+        "es": "Una montaña rusa familiar tipo bobsled de Gerstlauer en Vikingeland, de 16 m de altura y 60 km/h en 480 m de recorrido, inaugurada en 2002. Menores de 130 cm, solo con un adulto. Mín. 100cm.",
+        "fr": "Un coaster familial de type bobsleigh de Gerstlauer à Vikingeland, haut de 16 m et atteignant 60 km/h sur 480 m de parcours, ouvert en 2002. Sous 130 cm, uniquement avec un adulte. Min 100cm.",
+        "de": "Ein familienfreundlicher Bobsled-Coaster von Gerstlauer in Vikingeland, 16 m hoch und 60 km/h schnell auf 480 m Strecke, 2002 eröffnet. Unter 130 cm nur mit Erwachsenem. Min 100cm.",
+        "it": "Una montagna russa familiare tipo bob di Gerstlauer a Vikingeland, alta 16 m e a 60 km/h su 480 m di percorso, aperta nel 2002. Sotto i 130 cm solo con un adulto. Min 100cm.",
+        "nl": "Een familiebobsledecoaster van Gerstlauer in Vikingeland, 16 m hoog en 60 km/u over 480 m baan, geopend in 2002. Onder 130 cm alleen met een volwassene. Min 100cm.",
+        "pt": "Uma montanha-russa familiar tipo bobsled da Gerstlauer em Vikingeland, com 16 m de altura e 60 km/h em 480 m de percurso, inaugurada em 2002. Abaixo de 130 cm, só com um adulto. Mín. 100cm.",
+        "ru": "Семейные горки-бобслей Gerstlauer в Vikingeland: высота 16 м, скорость 60 км/ч, трасса 480 м; открыты в 2002 году. Ниже 130 см — только со взрослым. Рост от 100 см.",
+        "zh": "Vikingeland的Gerstlauer家庭雪橇式过山车，高16米，轨道长480米，时速60公里，2002年开放。身高不足130厘米需成人陪同。 最低身高100厘米。",
+        "ar": "قطار جبال روسية عائلي بطراز الزلاجة من Gerstlauer في Vikingeland بارتفاع 16 م وسرعة 60 كم/س على مسار طوله 480 م، افتُتح عام 2002. من هم دون 130 سم مع شخص بالغ فقط. الحد الأدنى 100 سم."
+      }
+    },
+    "det_nye_vandtarn": {
+      "desc": {
+        "en": "A Zierer junior drop tower in Bondegårdsland: a 12 m free fall from the new, shining water tower, where the farmer asks you to check whether the painter did a good job, opened in 2015.",
+        "es": "Una torre de caída infantil de Zierer en Bondegårdsland: una caída libre de 12 m desde la nueva y reluciente torre de agua, donde el granjero te pide comprobar si el pintor hizo un buen trabajo, inaugurada en 2015.",
+        "fr": "Une tour de chute junior de Zierer à Bondegårdsland : une chute libre de 12 m depuis le nouveau château d'eau étincelant, où le fermier vous demande de vérifier le travail du peintre, ouverte en 2015.",
+        "de": "Ein Junior-Freifallturm von Zierer in Bondegårdsland: 12 m freier Fall vom neuen, glänzenden Wasserturm, wo der Bauer um Hilfe beim Prüfen der Malerarbeiten bittet, 2015 eröffnet.",
+        "it": "Una torre di caduta junior di Zierer a Bondegårdsland: una caduta libera di 12 m dalla nuova e lucente torre dell'acqua, dove il contadino chiede di controllare il lavoro del pittore, aperta nel 2015.",
+        "nl": "Een junior-valtoren van Zierer in Bondegårdsland: een vrije val van 12 m vanaf de nieuwe, glimmende watertoren, waar de boer vraagt om te controleren of de schilder goed werk heeft geleverd, geopend in 2015.",
+        "pt": "Uma torre de queda júnior da Zierer em Bondegårdsland: uma queda livre de 12 m da nova e reluzente torre de água, onde o agricultor pede para verificar se o pintor fez um bom trabalho, inaugurada em 2015.",
+        "ru": "Детская башня свободного падения Zierer в Bondegårdsland: свободное падение с 12 м с новой блестящей водонапорной башни, где фермер просит проверить работу маляра; открыта в 2015 году.",
+        "zh": "Bondegårdsland的Zierer儿童跳楼机：从崭新闪亮的水塔上自由落体12米，农夫请你检查油漆工是否干得漂亮，2015年开放。",
+        "ar": "برج سقوط للصغار من Zierer في Bondegårdsland: سقوط حر من ارتفاع 12 م من برج المياه الجديد اللامع، حيث يطلب المزارع التحقق من جودة عمل الدهان، افتُتح عام 2015."
+      }
+    },
+    "vandland_black_hole": {
+      "desc": {
+        "en": "A dark, enclosed tube slide in the Vandland aqua park: riders go from light to darkness in less than a second, through bends and splashes into a big pool, opened in 1996. The Vandland aqua park is open in summer only. Min 120cm.",
+        "es": "Un tobogán de tubo cerrado y oscuro en el parque acuático Vandland: se pasa de la luz a la oscuridad en menos de un segundo, entre curvas y salpicaduras hasta una gran piscina, inaugurado en 1996. El parque acuático Vandland solo abre en verano. Mín. 120cm.",
+        "fr": "Un toboggan tubulaire fermé et sombre dans le parc aquatique Vandland : on passe de la lumière à l'obscurité en moins d'une seconde, entre virages et éclaboussures, jusqu'à un grand bassin, ouvert en 1996. Le parc aquatique Vandland n'ouvre qu'en été. Min 120cm.",
+        "de": "Eine dunkle, geschlossene Röhrenrutsche im Wasserpark Vandland: In weniger als einer Sekunde geht es vom Licht in die Dunkelheit, durch Kurven und Spritzer in ein großes Becken, 1996 eröffnet. Der Wasserpark Vandland ist nur im Sommer geöffnet. Min 120cm.",
+        "it": "Uno scivolo a tubo chiuso e buio nel parco acquatico Vandland: si passa dalla luce al buio in meno di un secondo, tra curve e schizzi, fino a una grande vasca, aperto nel 1996. Il parco acquatico Vandland è aperto solo in estate. Min 120cm.",
+        "nl": "Een donkere, gesloten buisglijbaan in het waterpark Vandland: je gaat in minder dan een seconde van licht naar duisternis, door bochten en spatten naar een groot bassin, geopend in 1996. Het waterpark Vandland is alleen in de zomer open. Min 120cm.",
+        "pt": "Um escorrega de tubo fechado e escuro no parque aquático Vandland: passa-se da luz à escuridão em menos de um segundo, entre curvas e salpicos, até uma grande piscina, inaugurado em 1996. O parque aquático Vandland só abre no verão. Mín. 120cm.",
+        "ru": "Тёмная закрытая трубчатая горка в аквапарке Vandland: меньше чем за секунду вы переходите от света к темноте, проносясь через повороты и брызги в большой бассейн; открыта в 1996 году. Аквапарк Vandland работает только летом. Рост от 120 см.",
+        "zh": "水上乐园Vandland里的封闭黑暗管道滑道，不到一秒就从光明进入黑暗，穿过弯道和水花，最后落入大水池，1996年开放。 Vandland水上乐园仅在夏季开放。 最低身高120厘米。",
+        "ar": "زحليقة أنبوبية مظلمة ومغلقة في المتنزه المائي Vandland، تنتقل فيها من الضوء إلى الظلام في أقل من ثانية عبر المنعطفات والرذاذ نحو مسبح كبير، افتُتحت عام 1996. المتنزه المائي Vandland مفتوح في الصيف فقط. الحد الأدنى 120 سم."
+      }
+    },
+    "midgaardsormen": {
+      "desc": {
+        "en": "A new Intamin Hot Racer in the expanded Vikingeland, opening in 2027 as the park's 10th coaster and its first with inversions: single-rail track, single-seat rows, 3 inversions, 2 launches, 603 m of track and up to 75 km/h. Opening date not announced. Min 120cm.",
+        "es": "Un nuevo Hot Racer de Intamin en la ampliada Vikingeland, que abrirá en 2027 como décima montaña rusa del parque y la primera con inversiones: vía única, asientos individuales, 3 inversiones, 2 lanzamientos, 603 m de recorrido y hasta 75 km/h. Fecha de apertura sin anunciar. Mín. 120cm.",
+        "fr": "Un nouveau Hot Racer d'Intamin dans Vikingeland agrandie, qui ouvrira en 2027 comme dixième coaster du parc et premier avec des inversions : rail unique, sièges individuels, 3 inversions, 2 lancements, 603 m de parcours et jusqu'à 75 km/h. Date d'ouverture non annoncée. Min 120cm.",
+        "de": "Ein neuer Intamin Hot Racer im erweiterten Vikingeland, der 2027 als zehnte Achterbahn des Parks und erste mit Inversionen eröffnet: Einschienenbahn, Einzelsitze, 3 Inversionen, 2 Katapultstarts, 603 m Strecke und bis zu 75 km/h. Eröffnungstermin nicht bekannt. Min 120cm.",
+        "it": "Un nuovo Hot Racer di Intamin nella Vikingeland ampliata, che aprirà nel 2027 come decima montagna russa del parco e prima con inversioni: monorotaia, posti singoli, 3 inversioni, 2 lanci, 603 m di percorso e fino a 75 km/h. Data di apertura non annunciata. Min 120cm.",
+        "nl": "Een nieuwe Intamin Hot Racer in het uitgebreide Vikingeland, die in 2027 opent als tiende achtbaan van het park en de eerste met inversies: monorail, enkele zitplaatsen, 3 inversies, 2 lanceringen, 603 m baan en tot 75 km/u. Openingsdatum niet bekendgemaakt. Min 120cm.",
+        "pt": "Um novo Hot Racer da Intamin na Vikingeland ampliada, que abre em 2027 como a décima montanha-russa do parque e a primeira com inversões: via única, lugares individuais, 3 inversões, 2 lançamentos, 603 m de percurso e até 75 km/h. Data de abertura por anunciar. Mín. 120cm.",
+        "ru": "Новые горки Intamin Hot Racer в расширенной Vikingeland: откроются в 2027 году как десятые горки парка и первые с инверсиями; однорельсовая трасса, одиночные сиденья, 3 инверсии, 2 запуска, 603 м пути и скорость до 75 км/ч. Дата открытия не объявлена. Рост от 120 см.",
+        "zh": "扩建后的Vikingeland将在2027年迎来Intamin全新Hot Racer，这将是乐园的第十条过山车，也是第一条带翻转的过山车：单轨、单人座位、3次翻转、2次弹射、轨道长603米、时速最高75公里。开放日期尚未公布。 最低身高120厘米。",
+        "ar": "قطار Hot Racer جديد من Intamin في منطقة Vikingeland الموسّعة، يفتتح عام 2027 كعاشر قطار جبال روسية في المتنزه وأول قطار بانقلابات: مسار أحادي ومقاعد فردية و3 انقلابات وقذفان ومسار طوله 603 م وسرعة تصل إلى 75 كم/س. لم يُعلن موعد الافتتاح. الحد الأدنى 120 سم."
+      }
+    }
+  },
+  "food": {
+    "food_western_saloon_pizzeria": {
+      "desc": {
+        "en": "Pizza buffet with stone-oven pizzas, pasta, antipasti and salads, soft drinks included.",
+        "es": "Bufé de pizzas al horno de piedra, pasta, antipasti y ensaladas, con refrescos incluidos.",
+        "fr": "Buffet de pizzas au four à pierre, pâtes, antipasti et salades, boissons gazeuses comprises.",
+        "de": "Pizzabuffet mit Steinofenpizzen, Pasta, Antipasti und Salaten, Softdrinks inklusive.",
+        "it": "Buffet di pizze cotte nel forno di pietra, pasta, antipasti e insalate, bibite incluse.",
+        "nl": "Pizzabuffet met pizza's uit de steenoven, pasta, antipasti en salades, frisdrank inbegrepen.",
+        "pt": "Buffet de pizzas de forno de pedra, massas, antipasti e saladas, bebidas incluídas.",
+        "ru": "Пицца-буфет: пицца из каменной печи, паста, антипасти и салаты, безалкогольные напитки включены.",
+        "zh": "披萨自助餐，提供石炉披萨、意面、前菜和沙拉，含软饮。",
+        "ar": "بوفيه بيتزا مخبوزة في فرن حجري مع المعكرونة والمقبلات والسلطات والمشروبات الغازية مشمولة."
+      }
+    },
+    "food_joes_burger_spareribs": {
+      "desc": {
+        "en": "Buffet where you build your own burger and eat spareribs, with free soft drinks and organic juice.",
+        "es": "Bufé donde te montas tu propia hamburguesa y comes costillas, con refrescos y zumo ecológico gratis.",
+        "fr": "Buffet où l'on compose son propre burger et où l'on mange des travers de porc, avec boissons gazeuses et jus bio à volonté.",
+        "de": "Buffet, bei dem man seinen eigenen Burger belegt und Spareribs isst, mit kostenlosen Softdrinks und Bio-Saft.",
+        "it": "Buffet dove ci si prepara il proprio hamburger e si mangiano costine, con bibite e succo biologico inclusi.",
+        "nl": "Buffet waar je je eigen burger samenstelt en spareribs eet, met gratis frisdrank en biologisch sap.",
+        "pt": "Buffet onde se monta o próprio hambúrguer e se comem costelas, com refrigerantes e sumo biológico incluídos.",
+        "ru": "Буфет, где можно собрать собственный бургер и поесть рёбрышки; безалкогольные напитки и органический сок включены.",
+        "zh": "自助餐厅，可自己搭配汉堡并享用烤肋排，软饮和有机果汁免费续杯。",
+        "ar": "بوفيه تصنع فيه برغرك بنفسك وتتناول أضلاع الخنزير مع مشروبات غازية وعصير عضوي مجاناً."
+      }
+    },
+    "food_laredo_buffet": {
+      "desc": {
+        "en": "Family buffet in Westernland with roast and fried chicken, braised pork, mac and cheese and a salad buffet.",
+        "es": "Bufé familiar en Westernland con pollo asado y frito, cerdo estofado, macarrones con queso y bufé de ensaladas.",
+        "fr": "Buffet familial à Westernland avec poulet rôti et frit, porc braisé, mac and cheese et buffet de salades.",
+        "de": "Familienbuffet in Westernland mit gebratenem und frittiertem Hähnchen, geschmortem Schwein, Mac and Cheese und Salatbuffet.",
+        "it": "Buffet per famiglie a Westernland con pollo arrosto e fritto, maiale brasato, mac and cheese e buffet di insalate.",
+        "nl": "Familiebuffet in Westernland met gebraden en gefrituurde kip, gestoofd varkensvlees, mac and cheese en saladebuffet.",
+        "pt": "Buffet familiar em Westernland com frango assado e frito, porco estufado, mac and cheese e buffet de saladas.",
+        "ru": "Семейный буфет в Westernland: жареная и запечённая курица, тушёная свинина, мак-н-чиз и салат-бар.",
+        "zh": "Westernland的家庭自助餐，有烤鸡、炸鸡、炖猪肉、芝士通心粉和沙拉自助。",
+        "ar": "بوفيه عائلي في Westernland يقدم الدجاج المشوي والمقلي ولحم الخنزير المطهو ببطء والماك آند تشيز وبوفيه سلطات."
+      }
+    },
+    "food_pirates_food_market": {
+      "desc": {
+        "en": "Pirate-themed food market in Piratland with burgers, sides and cold drinks.",
+        "es": "Mercado de comida con temática pirata en Piratland, con hamburguesas, guarniciones y bebidas frías.",
+        "fr": "Marché gourmand sur le thème des pirates à Piratland, avec burgers, accompagnements et boissons fraîches.",
+        "de": "Piraten-Foodmarket in Piratland mit Burgern, Beilagen und kalten Getränken.",
+        "it": "Mercato del cibo a tema pirata a Piratland con hamburger, contorni e bevande fredde.",
+        "nl": "Foodmarkt met piratenthema in Piratland met burgers, bijgerechten en koude dranken.",
+        "pt": "Mercado de comida com tema pirata em Piratland, com hambúrgueres, acompanhamentos e bebidas frias.",
+        "ru": "Пиратский фуд-маркет в Piratland: бургеры, гарниры и холодные напитки.",
+        "zh": "Piratland的海盗主题美食市场，供应汉堡、配菜和冷饮。",
+        "ar": "سوق طعام بطابع القراصنة في Piratland يقدم البرغر والأطباق الجانبية والمشروبات الباردة."
+      }
+    }
+  },
+  "hotels": {
+    "hotel_lubker_golf_spa_resort": {
+      "desc": {
+        "en": "Resort with spa, pool and apartments, about 2 km from the park.",
+        "es": "Resort con spa, piscina y apartamentos, a unos 2 km del parque.",
+        "fr": "Resort avec spa, piscine et appartements, à environ 2 km du parc.",
+        "de": "Resort mit Spa, Pool und Apartments, etwa 2 km vom Park entfernt.",
+        "it": "Resort con spa, piscina e appartamenti, a circa 2 km dal parco.",
+        "nl": "Resort met spa, zwembad en appartementen, ongeveer 2 km van het park.",
+        "pt": "Resort com spa, piscina e apartamentos, a cerca de 2 km do parque.",
+        "ru": "Курорт со спа, бассейном и апартаментами примерно в 2 км от парка.",
+        "zh": "距乐园约2公里的度假村，设有水疗、泳池和公寓。",
+        "ar": "منتجع بسبا ومسبح وشقق على بعد نحو 2 كم من المتنزه."
+      }
+    },
+    "hotel_marina_grenaa": {
+      "desc": {
+        "en": "Hotel in Grenaa near the forest and beach, about 25 km from the park.",
+        "es": "Hotel en Grenaa junto al bosque y la playa, a unos 25 km del parque.",
+        "fr": "Hôtel à Grenaa près de la forêt et de la plage, à environ 25 km du parc.",
+        "de": "Hotel in Grenaa nahe Wald und Strand, etwa 25 km vom Park entfernt.",
+        "it": "Hotel a Grenaa vicino al bosco e alla spiaggia, a circa 25 km dal parco.",
+        "nl": "Hotel in Grenaa bij het bos en het strand, ongeveer 25 km van het park.",
+        "pt": "Hotel em Grenaa perto da floresta e da praia, a cerca de 25 km do parque.",
+        "ru": "Отель в Гренаа у леса и пляжа, примерно в 25 км от парка.",
+        "zh": "位于Grenaa的酒店，毗邻森林和海滩，距乐园约25公里。",
+        "ar": "فندق في غرينا قرب الغابة والشاطئ على بعد نحو 25 كم من المتنزه."
+      }
+    },
+    "hotel_kysthotellet_grenaa": {
+      "desc": {
+        "en": "3-star coastal hotel in Grenaa with free breakfast, about 25 to 30 km from the park.",
+        "es": "Hotel costero de 3 estrellas en Grenaa con desayuno gratis, a unos 25–30 km del parque.",
+        "fr": "Hôtel 3 étoiles côtier à Grenaa avec petit-déjeuner gratuit, à 25–30 km du parc.",
+        "de": "3-Sterne-Hotel an der Küste in Grenaa mit kostenlosem Frühstück, etwa 25–30 km vom Park entfernt.",
+        "it": "Hotel costiero a 3 stelle a Grenaa con colazione gratuita, a circa 25–30 km dal parco.",
+        "nl": "Kusthotel met 3 sterren in Grenaa met gratis ontbijt, ongeveer 25–30 km van het park.",
+        "pt": "Hotel costeiro de 3 estrelas em Grenaa com pequeno-almoço grátis, a cerca de 25–30 km do parque.",
+        "ru": "Трёхзвёздочный прибрежный отель в Гренаа с бесплатным завтраком, в 25–30 км от парка.",
+        "zh": "位于Grenaa海边的三星级酒店，提供免费早餐，距乐园约25至30公里。",
+        "ar": "فندق ساحلي من 3 نجوم في غرينا مع فطور مجاني على بعد 25 إلى 30 كم من المتنزه."
+      }
+    },
+    "hotel_danland_norddjurs": {
+      "desc": {
+        "en": "Family holiday village by the beach with a pool and apartments, about 20 km from the park.",
+        "es": "Pueblo vacacional familiar junto a la playa con piscina y apartamentos, a unos 20 km del parque.",
+        "fr": "Village de vacances familial près de la plage avec piscine et appartements, à environ 20 km du parc.",
+        "de": "Familien-Feriendorf am Strand mit Pool und Apartments, etwa 20 km vom Park entfernt.",
+        "it": "Villaggio vacanze per famiglie vicino alla spiaggia con piscina e appartamenti, a circa 20 km dal parco.",
+        "nl": "Familievakantiedorp bij het strand met zwembad en appartementen, ongeveer 20 km van het park.",
+        "pt": "Aldeia de férias familiar junto à praia com piscina e apartamentos, a cerca de 20 km do parque.",
+        "ru": "Семейный курортный посёлок у пляжа с бассейном и апартаментами, примерно в 20 км от парка.",
+        "zh": "海滩边的家庭度假村，设有泳池和公寓，距乐园约20公里。",
+        "ar": "قرية عطلات عائلية قرب الشاطئ بمسبح وشقق على بعد نحو 20 كم من المتنزه."
+      }
+    },
+    "hotel_gjerrild_kro": {
+      "desc": {
+        "en": "Cosy family-run Danish inn with a restaurant near forest and beach, about 20 km from the park.",
+        "es": "Acogedora posada danesa familiar con restaurante cerca del bosque y la playa, a unos 20 km del parque.",
+        "fr": "Auberge danoise familiale et chaleureuse avec restaurant près de la forêt et de la plage, à environ 20 km du parc.",
+        "de": "Gemütlicher, familiengeführter dänischer Gasthof mit Restaurant nahe Wald und Strand, etwa 20 km vom Park entfernt.",
+        "it": "Accogliente locanda danese a conduzione familiare con ristorante vicino al bosco e alla spiaggia, a circa 20 km dal parco.",
+        "nl": "Gezellige, familiegeleide Deense herberg met restaurant bij bos en strand, ongeveer 20 km van het park.",
+        "pt": "Acolhedora estalagem dinamarquesa familiar com restaurante perto da floresta e da praia, a cerca de 20 km do parque.",
+        "ru": "Уютный семейный датский трактир с рестораном у леса и пляжа, примерно в 20 км от парка.",
+        "zh": "温馨的家庭经营丹麦客栈，设有餐厅，靠近森林和海滩，距乐园约20公里。",
+        "ar": "نُزل دنماركي عائلي دافئ بمطعم قرب الغابة والشاطئ على بعد نحو 20 كم من المتنزه."
+      }
+    }
+  }
+}
